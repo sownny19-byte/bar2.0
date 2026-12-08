@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>彬Bar</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;700;900&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <script>
         tailwind.config = {
@@ -30,8 +33,6 @@
         }
     </script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;700;900&display=swap');
-        
         body {
             font-family: 'Noto Sans TC', sans-serif;
             background-color: #121212;
@@ -152,125 +153,88 @@
         <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
             <div class="flex items-center gap-4">
                 <div class="relative h-14 w-auto flex-shrink-0 py-1 cursor-pointer hover:scale-105 transition-transform duration-300 group" onclick="location.reload()" title="彬Bar - 點擊重新整理">
-                    <svg id="brand-logo" viewBox="0 0 156 105" class="h-full w-auto transition-all duration-300 filter drop-shadow-[0_2px_10px_rgba(212,175,55,0.4)]">
+                    <svg id="brand-logo" viewBox="0 0 156 105" class="h-full w-auto transition-all duration-300 filter drop-shadow-[0_1px_4px_rgba(0,0,0,0.5)]">
                         <defs>
-                            <!-- 奢華立體金屬金漸層 -->
+                            <!-- 低調霧面香檳金漸層 -->
                             <linearGradient id="logo-gold" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" style="stop-color:#fffbeb;stop-opacity:1" />
-                                <stop offset="30%" style="stop-color:#fde68a;stop-opacity:1" />
-                                <stop offset="65%" style="stop-color:#d4af37;stop-opacity:1" />
-                                <stop offset="100%" style="stop-color:#b45309;stop-opacity:1" />
+                                <stop offset="0%" style="stop-color:#e8d5a3;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#c9a857;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#967530;stop-opacity:1" />
                             </linearGradient>
-                            <!-- 高亮實心杯頸結漸層 (深色背景高對比) -->
-                            <radialGradient id="knop-bright" cx="35%" cy="35%" r="70%">
-                                <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
-                                <stop offset="40%" style="stop-color:#fef08a;stop-opacity:1" />
-                                <stop offset="80%" style="stop-color:#f59e0b;stop-opacity:1" />
-                                <stop offset="100%" style="stop-color:#b45309;stop-opacity:1" />
-                            </radialGradient>
-                            <!-- 細長杯腳支柱與雞尾酒針專用高亮立體漸層 -->
-                            <linearGradient id="stem-bright" x1="0%" y1="0%" x2="100%" y2="0%">
-                                <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
-                                <stop offset="45%" style="stop-color:#ffffff;stop-opacity:1" />
-                                <stop offset="75%" style="stop-color:#fef08a;stop-opacity:1" />
-                                <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+                            <!-- 沉穩古銅霧金漸層 (杯腳與細節) -->
+                            <linearGradient id="logo-gold-soft" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#a8873c;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#e2ce98;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#8c6d2b;stop-opacity:1" />
                             </linearGradient>
-                            <!-- 「彡」部流暢金色光帶漸層 -->
+                            <!-- 「彡」部低調金屬流線漸層 -->
                             <linearGradient id="san-ribbon" x1="100%" y1="0%" x2="0%" y2="100%">
-                                <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
-                                <stop offset="25%" style="stop-color:#fef08a;stop-opacity:1" />
-                                <stop offset="70%" style="stop-color:#d4af37;stop-opacity:1" />
-                                <stop offset="100%" style="stop-color:#92400e;stop-opacity:0.9" />
+                                <stop offset="0%" style="stop-color:#e6d39f;stop-opacity:1" />
+                                <stop offset="55%" style="stop-color:#c4a252;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#8a6b29;stop-opacity:0.95" />
                             </linearGradient>
-                            <!-- 倒掛馬丁尼杯身玻璃光澤漸層 -->
+                            <!-- 極淡煙燻金玻璃質感 -->
                             <linearGradient id="glass-bowl-fill" x1="50%" y1="0%" x2="50%" y2="100%">
-                                <stop offset="0%" style="stop-color:#fde68a;stop-opacity:0.35" />
-                                <stop offset="60%" style="stop-color:#d4af37;stop-opacity:0.14" />
-                                <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0.04" />
+                                <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.14" />
+                                <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0.02" />
                             </linearGradient>
                         </defs>
 
-                        <!-- 頂部金屬吊酒架橫軌 (串聯雙杯與右側視覺，使整體結構穩固協調) -->
-                        <line x1="10" y1="8" x2="112" y2="8" stroke="url(#logo-gold)" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
-                        <circle cx="10" cy="8" r="1.8" fill="#fef08a" opacity="0.7" />
-                        <circle cx="112" cy="8" r="1.8" fill="#fef08a" opacity="0.7" />
+                        <!-- 頂部極細吊酒架橫線 -->
+                        <line x1="12" y1="8" x2="110" y2="8" stroke="url(#logo-gold)" stroke-width="1" stroke-linecap="round" opacity="0.28" />
 
                         <!-- 左側倒掛馬丁尼杯 (「彬」左半部「木」) -->
                         <g>
                             <!-- 頂部倒掛杯底盤 (一) -->
-                            <ellipse cx="30" cy="15" rx="16" ry="2.8" fill="url(#knop-bright)" />
-                            <path d="M13,15 L47,15" stroke="#fef08a" stroke-width="4.2" stroke-linecap="round" fill="none" />
-                            <path d="M17,14.2 L43,14.2" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" fill="none" />
-                            <path d="M25,15 L30,22 L35,15 Z" fill="url(#knop-bright)" />
-                            <!-- 垂直細長杯腳支柱 (丨) -->
-                            <rect x="27.3" y="15" width="5.4" height="31" rx="2.5" fill="url(#stem-bright)" stroke="#fef08a" stroke-width="0.6" />
-                            <line x1="29.3" y1="16" x2="29.3" y2="44" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" />
-                            <!-- 延伸至杯身內的實心中軸線 (木字中豎延伸) -->
-                            <path d="M30,46 L30,68" stroke="#fef08a" stroke-width="2.4" stroke-linecap="round" opacity="0.85" fill="none" />
+                            <path d="M14,15 L46,15" stroke="url(#logo-gold)" stroke-width="3.2" stroke-linecap="round" fill="none" />
+                            <path d="M26,15 L30,20.5 L34,15 Z" fill="url(#logo-gold-soft)" />
+                            <!-- 細緻杯腳支柱 (丨) -->
+                            <rect x="28.3" y="15" width="3.4" height="30" rx="1.7" fill="url(#logo-gold-soft)" />
+                            <!-- 延伸至杯身內的中軸線 -->
+                            <path d="M30,46 L30,68" stroke="url(#logo-gold)" stroke-width="1.8" stroke-linecap="round" opacity="0.7" fill="none" />
                             <!-- 倒掛錐形馬丁尼杯身 (ノ 丶) -->
-                            <path d="M30,45 L11,76 Q30,81.5 49,76 Z" fill="url(#glass-bowl-fill)" />
-                            <path d="M11,76 Q30,71.5 49,76" stroke="url(#logo-gold)" stroke-width="1.3" stroke-opacity="0.55" fill="none" />
-                            <path d="M30,45 L11,76" stroke="url(#logo-gold)" stroke-width="3.8" stroke-linecap="round" fill="none" />
-                            <path d="M30,45 L49,76" stroke="url(#logo-gold)" stroke-width="3.8" stroke-linecap="round" fill="none" />
-                            <path d="M11,76 Q30,81.5 49,76" stroke="#fef08a" stroke-width="2.3" fill="none" />
-                            <!-- 杯身玻璃反光線 -->
-                            <path d="M27.5,51 L16.5,70" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.7" fill="none" />
-                            <!-- 高對比立體杯頸結 (Knop) -->
-                            <polygon points="30,39 36.2,45 30,51 23.8,45" fill="url(#knop-bright)" stroke="#fffbeb" stroke-width="0.9" />
-                            <ellipse cx="30" cy="45" rx="6.2" ry="2.6" fill="url(#knop-bright)" stroke="#fffbeb" stroke-width="1" />
-                            <ellipse cx="28.5" cy="44.3" rx="2.3" ry="0.8" fill="#ffffff" />
+                            <path d="M30,45 L12,76 Q30,80.5 48,76 Z" fill="url(#glass-bowl-fill)" />
+                            <path d="M12,76 Q30,72 48,76" stroke="url(#logo-gold)" stroke-width="0.9" stroke-opacity="0.38" fill="none" />
+                            <path d="M30,45 L12,76" stroke="url(#logo-gold)" stroke-width="2.9" stroke-linecap="round" fill="none" />
+                            <path d="M30,45 L48,76" stroke="url(#logo-gold)" stroke-width="2.9" stroke-linecap="round" fill="none" />
+                            <path d="M12,76 Q30,80.5 48,76" stroke="url(#logo-gold)" stroke-width="1.7" fill="none" />
+                            <!-- 簡約杯頸結 (Knop) -->
+                            <polygon points="30,40.5 34.4,45 30,49.5 25.6,45" fill="url(#logo-gold-soft)" stroke="#e8d5a3" stroke-width="0.5" />
                         </g>
 
                         <!-- 右側倒掛馬丁尼杯 (「彬」中間「木」) -->
                         <g>
                             <!-- 頂部倒掛杯底盤 (一) -->
-                            <ellipse cx="75" cy="15" rx="16" ry="2.8" fill="url(#knop-bright)" />
-                            <path d="M58,15 L92,15" stroke="#fef08a" stroke-width="4.2" stroke-linecap="round" fill="none" />
-                            <path d="M62,14.2 L88,14.2" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" fill="none" />
-                            <path d="M70,15 L75,22 L80,15 Z" fill="url(#knop-bright)" />
-                            <!-- 垂直細長杯腳支柱 (丨) -->
-                            <rect x="72.3" y="15" width="5.4" height="31" rx="2.5" fill="url(#stem-bright)" stroke="#fef08a" stroke-width="0.6" />
-                            <line x1="74.3" y1="16" x2="74.3" y2="44" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" />
-                            <!-- 延伸至杯身內的實心中軸線 (木字中豎延伸) -->
-                            <path d="M75,46 L75,68" stroke="#fef08a" stroke-width="2.4" stroke-linecap="round" opacity="0.85" fill="none" />
+                            <path d="M59,15 L91,15" stroke="url(#logo-gold)" stroke-width="3.2" stroke-linecap="round" fill="none" />
+                            <path d="M71,15 L75,20.5 L79,15 Z" fill="url(#logo-gold-soft)" />
+                            <!-- 細緻杯腳支柱 (丨) -->
+                            <rect x="73.3" y="15" width="3.4" height="30" rx="1.7" fill="url(#logo-gold-soft)" />
+                            <!-- 延伸至杯身內的中軸線 -->
+                            <path d="M75,46 L75,68" stroke="url(#logo-gold)" stroke-width="1.8" stroke-linecap="round" opacity="0.7" fill="none" />
                             <!-- 倒掛錐形馬丁尼杯身 (ノ 丶) -->
-                            <path d="M75,45 L56,76 Q75,81.5 94,76 Z" fill="url(#glass-bowl-fill)" />
-                            <path d="M56,76 Q75,71.5 94,76" stroke="url(#logo-gold)" stroke-width="1.3" stroke-opacity="0.55" fill="none" />
-                            <path d="M75,45 L56,76" stroke="url(#logo-gold)" stroke-width="3.8" stroke-linecap="round" fill="none" />
-                            <path d="M75,45 L94,76" stroke="url(#logo-gold)" stroke-width="3.8" stroke-linecap="round" fill="none" />
-                            <path d="M56,76 Q75,81.5 94,76" stroke="#fef08a" stroke-width="2.3" fill="none" />
-                            <!-- 杯身玻璃反光線 -->
-                            <path d="M72.5,51 L61.5,70" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.7" fill="none" />
-                            <!-- 高對比立體杯頸結 (Knop) -->
-                            <polygon points="75,39 81.2,45 75,51 68.8,45" fill="url(#knop-bright)" stroke="#fffbeb" stroke-width="0.9" />
-                            <ellipse cx="75" cy="45" rx="6.2" ry="2.6" fill="url(#knop-bright)" stroke="#fffbeb" stroke-width="1" />
-                            <ellipse cx="73.5" cy="44.3" rx="2.3" ry="0.8" fill="#ffffff" />
+                            <path d="M75,45 L57,76 Q75,80.5 93,76 Z" fill="url(#glass-bowl-fill)" />
+                            <path d="M57,76 Q75,72 93,76" stroke="url(#logo-gold)" stroke-width="0.9" stroke-opacity="0.38" fill="none" />
+                            <path d="M75,45 L57,76" stroke="url(#logo-gold)" stroke-width="2.9" stroke-linecap="round" fill="none" />
+                            <path d="M75,45 L93,76" stroke="url(#logo-gold)" stroke-width="2.9" stroke-linecap="round" fill="none" />
+                            <path d="M57,76 Q75,80.5 93,76" stroke="url(#logo-gold)" stroke-width="1.7" fill="none" />
+                            <!-- 簡約杯頸結 (Knop) -->
+                            <polygon points="75,40.5 79.4,45 75,49.5 70.6,45" fill="url(#logo-gold-soft)" stroke="#e8d5a3" stroke-width="0.5" />
                         </g>
 
-                        <!-- 右側「彡」部：融合「雞尾酒裝飾針 (含橄欖) + 吧匙金屬流線 + 金色酒液托盤弧線」 -->
+                        <!-- 右側「彡」部：簡約雞尾酒針與橄欖 + 低調金屬流線 + 俐落承托弧線 -->
                         <g>
-                            <!-- 第一撇 (上)：斜插式金屬雞尾酒針 + 黃金橄欖 (呼應馬丁尼主題與杯頸結金屬球體) -->
-                            <path d="M138,14 C124,25 110,34 94,41" stroke="url(#san-ribbon)" stroke-width="4" stroke-linecap="round" fill="none" />
-                            <path d="M137,13.5 C124,24 111,32 97,39" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" opacity="0.8" fill="none" />
-                            <!-- 雞尾酒針頂端圓環與串起的馬丁尼橄欖 -->
-                            <circle cx="140" cy="12.5" r="2.6" fill="url(#knop-bright)" stroke="#ffffff" stroke-width="0.7" />
+                            <!-- 第一撇 (上)：細緻雞尾酒針與霧金橄欖 -->
+                            <path d="M137,15 C124,25.5 110,34 95,41" stroke="url(#san-ribbon)" stroke-width="3" stroke-linecap="round" fill="none" />
+                            <circle cx="139.5" cy="13.2" r="2.2" fill="none" stroke="url(#logo-gold)" stroke-width="1.3" />
                             <g transform="translate(119, 27.5) rotate(-31)">
-                                <ellipse cx="0" cy="0" rx="5.8" ry="3.8" fill="url(#knop-bright)" stroke="#fffbeb" stroke-width="0.9" />
-                                <ellipse cx="-1.5" cy="-1" rx="2.2" ry="0.9" fill="#ffffff" opacity="0.9" />
+                                <ellipse cx="0" cy="0" rx="4.9" ry="3.1" fill="url(#logo-gold-soft)" stroke="#e8d5a3" stroke-width="0.5" />
                             </g>
 
-                            <!-- 第二撇 (中)：流線型漸變金屬撇畫 (與第一撇平行呼應，並帶出動態流線) -->
-                            <path d="M144,37 C128,50 111,59 92,65" stroke="url(#san-ribbon)" stroke-width="4.4" stroke-linecap="round" fill="none" />
-                            <path d="M143,36.5 C128,49 112,57 95,63.5" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.8" fill="none" />
-                            <circle cx="145.5" cy="35.8" r="2.2" fill="url(#knop-bright)" />
+                            <!-- 第二撇 (中)：俐落金屬弧線 -->
+                            <path d="M143,38 C127,50.5 110,59 92,65" stroke="url(#san-ribbon)" stroke-width="3.2" stroke-linecap="round" fill="none" />
 
-                            <!-- 第三撇 (下)：流暢的黃金酒液絲帶 / 吧台承托弧線，從右側優雅收攏托起兩座馬丁尼杯 -->
-                            <path d="M148,61 C124,89 72,97 7,83 C45,92 108,85 148,61 Z" fill="url(#san-ribbon)" />
-                            <path d="M148,61 C116,91 62,95 7,83" stroke="url(#san-ribbon)" stroke-width="4.5" stroke-linecap="round" fill="none" />
-                            <!-- 弧線頂部白金高光邊緣，與杯口、杯腳高光完全統一 -->
-                            <path d="M144,63.5 C114,88 64,92 13,83" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.85" fill="none" />
-                            <!-- 微醺星芒點綴 (平衡右上與中段視覺空間) -->
-                            <path d="M107,18 L108.5,22 L112.5,23.5 L108.5,25 L107,29 L105.5,25 L101.5,23.5 L105.5,22 Z" fill="#fef08a" opacity="0.85" />
+                            <!-- 第三撇 (下)：優雅收尖承托弧線 -->
+                            <path d="M147,62 C121,88 68,94 9,83 C62,90 116,83 147,62 Z" fill="url(#san-ribbon)" stroke="url(#san-ribbon)" stroke-width="1.4" stroke-linejoin="round" />
                         </g>
                     </svg>
                 </div>
@@ -463,7 +427,7 @@
     </div>
 
     <!-- Orders Modal -->
-    <div id="orders-modal" class="fixed inset-0 bg-black/90 z-[70] hidden flex items-center justify-center p-4 backdrop-blur-md transition-opacity duration-300" onclick="window.closeOrdersList()">
+    <div id="orders-modal" class="fixed inset-0 bg-black/90 z-[70] hidden flex items-center justify-center p-4 backdrop-blur-md transition-opacity duration-300 opacity-0" onclick="window.closeOrdersList()">
         <div class="bg-bar-gray w-full max-w-md rounded-2xl shadow-2xl border border-white/10 max-h-[80vh] flex flex-col" onclick="event.stopPropagation()">
             <div class="p-5 border-b border-white/10 flex justify-between items-center bg-gradient-to-r from-blue-900 to-bar-gray rounded-t-2xl">
                 <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white"><i class="fas fa-clipboard-check text-lg"></i></div><div><h3 class="text-xl font-bold text-white">已點清單</h3><p class="text-xs text-blue-200">點擊項目可查看詳情</p></div></div>
@@ -482,7 +446,7 @@
     </div>
 
     <!-- Editor Modal -->
-    <div id="editor-modal" class="fixed inset-0 bg-black/90 z-[70] hidden flex items-center justify-center p-4 backdrop-blur-md transition-opacity duration-300" onclick="window.closeEditor()">
+    <div id="editor-modal" class="fixed inset-0 bg-black/90 z-[70] hidden flex items-center justify-center p-4 backdrop-blur-md transition-opacity duration-300 opacity-0" onclick="window.closeEditor()">
         <div class="bg-bar-gray w-full max-w-2xl rounded-2xl shadow-2xl border border-white/10 max-h-[90vh] flex flex-col" onclick="event.stopPropagation()">
             <div class="p-4 border-b border-white/10 flex justify-between items-center bg-bar-gray rounded-t-2xl"><h3 id="editor-title" class="text-xl font-bold text-bar-gold">新增調酒</h3><button onclick="window.closeEditor()" class="text-gray-400 hover:text-white"><i class="fas fa-times text-xl"></i></button></div>
             <div id="editor-scroll-body" class="p-6 overflow-y-auto space-y-4 custom-scroll">
@@ -529,7 +493,7 @@
 
                 <div id="editor-form-start" class="mb-4"><label class="form-label">調酒照片 (可選)</label><div class="flex items-center gap-4"><div id="preview-container" class="w-24 h-24 bg-black/30 rounded-lg flex items-center justify-center overflow-hidden border border-white/10 relative"><img id="img-preview" src="" class="w-full h-full object-cover hidden z-10"><i id="preview-icon-display" class="fas fa-cocktail text-3xl text-gray-500 absolute z-0 transition-colors"></i></div><div class="flex-1"><input type="file" id="img-upload" accept="image/*" class="text-sm text-gray-400 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-bar-gold file:text-bar-dark hover:file:bg-yellow-400 cursor-pointer" onchange="window.handleImageUpload(this)"><p class="text-xs text-gray-500 mt-2">建議使用小於 500KB 的圖片以避免儲存失敗。</p><button onclick="window.clearImage()" class="text-xs text-red-400 mt-1 hover:text-red-300 underline hidden" id="clear-img-btn">移除照片</button></div></div></div>
                 <div class="grid grid-cols-2 gap-4"><div><label class="form-label">酒名</label><input type="text" id="inp-name" class="form-input" placeholder="例如：花生拿鐵"></div><div><label class="form-label">英文名</label><input type="text" id="inp-engname" class="form-input" placeholder="例如：Peanut Latte"></div></div>
-                <div class="grid grid-cols-2 gap-4"><div><label class="form-label">基酒種類</label><select id="inp-base" class="form-input appearance-none"><option value="威士忌">威士忌</option><option value="萊姆酒">萊姆酒</option><option value="琴酒">琴酒</option><option value="伏特加">伏特加</option><option value="龍舌蘭">龍舌蘭</option><option value="利口酒">利口酒</option><option value="其他">其他</option></select></div><div><label class="form-label">製作方式</label><select id="inp-type" class="form-input appearance-none"><option value="Simple Mix">直調</option><option value="Build">直注</option><option value="Stir">攪拌</option><option value="Shake">搖盪</option><option value="Blend">冰沙</option></select></div></div>
+                <div class="grid grid-cols-2 gap-4"><div><label class="form-label">基酒種類</label><select id="inp-base" class="form-input appearance-none"><option value="威士忌">威士忌</option><option value="萊姆酒">萊姆酒</option><option value="琴酒">琴酒</option><option value="伏特加">伏特加</option><option value="龍舌蘭">龍舌蘭</option><option value="利口酒">利口酒</option><option value="其他">其他</option></select></div><div><label class="form-label">製作方式</label><select id="inp-type" class="form-input appearance-none"><option value="Simple Mix">直調</option><option value="Build">直注</option><option value="Stir">攪拌</option><option value="Shake">搖盪</option><option value="Blend">冰沙</option><option value="Infuse">浸泡</option></select></div></div>
                 <div class="mb-4"><label class="form-label flex justify-between items-center">分類管理</label><div class="bg-black/20 p-3 rounded-lg border border-white/5"><div class="flex gap-2 mb-3"><input type="text" id="new-cat-input" class="form-input text-sm py-1.5" placeholder="輸入新分類名稱..."><button onclick="window.addNewCategory()" class="bg-bar-gold text-bar-dark px-3 rounded text-sm font-bold whitespace-nowrap hover:bg-yellow-400"><i class="fas fa-plus"></i> 新增</button></div><div id="category-editor-list" class="space-y-1 max-h-32 overflow-y-auto custom-scroll pr-1"></div></div></div>
                 <div class="bg-black/20 p-4 rounded-lg border border-white/5"><label class="form-label mb-3">選擇卡片圖示</label><div id="icon-selector" class="flex flex-wrap gap-2 max-h-32 overflow-y-auto mb-4 custom-scroll"></div><label class="form-label mb-3">選擇主題顏色</label><div id="color-selector" class="flex flex-wrap gap-3"></div></div>
                 <div><label class="form-label">材料</label><textarea id="inp-ingredients" class="form-input h-24" placeholder="材料清單..."></textarea></div>
@@ -559,7 +523,7 @@
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
         import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, setDoc, collection, onSnapshot, deleteDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { getFirestore, doc, setDoc, collection, onSnapshot, deleteDoc, writeBatch } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
         // ==========================================
         // 1. Firebase 初始化
@@ -596,7 +560,19 @@
         window.isCloudConnected = false;
         window.unsubscribes = [];
         window.currentUser = { name: '', role: 'guest' };
-        window.bartenderPassword = localStorage.getItem('binbar_pwd') || '095219';
+        window.bartenderPassword = (() => {
+            try { return localStorage.getItem('binbar_pwd') || '095219'; } catch (e) { return '095219'; }
+        })();
+
+        let toastTimer = null;
+        const modalTimers = new Map();
+        const badgeBounceTimers = new WeakMap();
+        let activeDialogCancel = null;
+        let isLoggingIn = false;
+        let isCloudConnecting = false;
+        let lastOrderCount = 0;
+        let iconSelectorInitialized = false;
+        let colorSelectorInitialized = false;
 
         window.baseSpiritMap = {
             "威士忌": "Whiskey",
@@ -636,7 +612,7 @@
         const fullDefaultDrinks = [
             { id: 1, name: "花生拿鐵", category: "simple", base: "威士忌", type: "Simple Mix", tags: ["甜點酒", "女生最愛"], icon: "fa-mug-hot", color: "text-yellow-600", ingredients: ["花生威士忌 45ml", "冰鮮奶 120ml"], method: "杯中加入大冰塊，依序倒入威士忌與鮮奶，稍微攪拌即可。", highlight: "喝起來像極了液體版的「花生牛奶」。" }, { id: 2, name: "花生可樂", category: "simple", base: "威士忌", type: "Simple Mix", tags: ["實驗性"], icon: "fa-bottle-water", color: "text-red-800", ingredients: ["花生威士忌 45ml", "可樂 補滿", "檸檬片 擠汁"], method: "加入檸檬片擠汁進去，平衡甜膩感。", highlight: "可樂的焦糖感與花生意外地搭。" }, { id: 3, name: "經典自由古巴 2.0", engName: "Cuba Libre", category: "simple", base: "萊姆酒", type: "Build", tags: ["經典"], icon: "fa-glass-whiskey", color: "text-orange-700", ingredients: ["萊姆酒 50ml", "可樂 150ml", "新鮮檸檬角 1/4"], method: "先擠入檸檬汁，再丟檸檬角，最後倒冰塊飲料。", highlight: "大量檸檬是精髓。" }, { id: 4, name: "熱帶鳳梨雷擊", category: "simple", base: "萊姆酒", type: "Build", tags: ["度假風"], icon: "fa-umbrella-beach", color: "text-yellow-400", ingredients: ["萊姆酒 45ml", "鳳梨汁 90ml", "蘇打水"], method: "攪拌均勻即可。", highlight: "滿滿熱帶風情。" }, { id: 5, name: "伯爵琴通寧", engName: "Earl Grey G&T", category: "simple", base: "琴酒", type: "Infuse", tags: ["茶香"], icon: "fa-leaf", color: "text-green-600", ingredients: ["琴酒 45ml", "通寧水 120ml", "伯爵茶包"], method: "茶包浸泡琴酒3分鐘，取出後加冰與通寧水。", highlight: "茶香與杜松子完美結合。" }, { id: 6, name: "蜜蜂膝蓋 (簡易版)", engName: "Bee's Knees", category: "simple", base: "琴酒", type: "Stir", tags: ["酸甜"], icon: "fa-lemon", color: "text-yellow-300", ingredients: ["琴酒 50ml", "蜂蜜水 20ml", "檸檬汁 20ml"], method: "攪拌至蜂蜜融化。", highlight: "酸甜平衡經典調酒。" }, { id: 7, name: "清爽氣泡水蜜桃", category: "simple", base: "伏特加", type: "Build", tags: ["網紅"], icon: "fa-ice-cream", color: "text-pink-400", ingredients: ["伏特加 45ml", "氣泡水", "水蜜桃罐頭"], method: "搗碎果肉，加冰與酒水。", highlight: "視覺效果極佳。" }, { id: 8, name: "莫斯科驢子", engName: "Moscow Mule", category: "simple", base: "伏特加", type: "Build", tags: ["暖身"], icon: "fa-horse", color: "text-gray-400", ingredients: ["伏特加 45ml", "薑汁汽水 120ml", "檸檬半顆"], method: "加入大量冰塊與檸檬汁。", highlight: "薑汁微辣感。" }, { id: 9, name: "椪柑琴酒騷兒", category: "advanced", base: "琴酒", type: "Shake", tags: ["季節限定"], icon: "fa-carrot", color: "text-orange-500", ingredients: ["琴酒 60ml", "椪柑汁 30ml", "檸檬汁 15ml", "楓糖漿 15ml"], method: "加冰搖盪15秒。", highlight: "楓糖木質香氣。" }, { id: 10, name: "冬季柑橘萊姆酒", category: "advanced", base: "萊姆酒", type: "Stir", tags: ["季節限定"], icon: "fa-holly-berry", color: "text-red-500", ingredients: ["萊姆酒 50ml", "椪柑果肉", "焦糖漿 10ml"], method: "搗碎果肉糖漿，加酒攪拌。", highlight: "焦糖與萊姆酒絕配。" }, { id: 11, name: "楓林威士忌", category: "advanced", base: "威士忌", type: "Stir", tags: ["慢飲"], icon: "fa-tree", color: "text-amber-700", ingredients: ["花生威士忌 60ml", "楓糖漿 10ml", "檸檬皮"], method: "大冰塊攪拌30圈。", highlight: "花生鹹甜加楓糖焦香。" }, { id: 12, name: "蜂蜜伏特加騷兒", category: "advanced", base: "伏特加", type: "Shake", tags: ["柔順"], icon: "fa-cloud-meatball", color: "text-yellow-200", ingredients: ["伏特加 60ml", "蜂蜜水 20ml", "檸檬汁 20ml"], method: "加冰搖盪。", highlight: "口感極度柔順。" }, { id: 13, name: "焦糖拿鐵馬丁尼", category: "creative", base: "伏特加", type: "Shake", tags: ["提神"], icon: "fa-coffee", color: "text-amber-900", ingredients: ["伏特加 45ml", "焦糖漿 15ml", "黑咖啡 30ml"], method: "強力搖盪至起泡。", highlight: "派對尾聲提神專用。" }, { id: 14, name: "果糖莫希托", category: "creative", base: "萊姆酒", type: "Stir", tags: ["便利"], icon: "fa-leaf", color: "text-green-400", ingredients: ["萊姆酒 50ml", "果糖 15ml", "檸檬角", "氣泡水"], method: "擠壓檸檬果糖，加酒攪拌補水。", highlight: "快速出杯。" },
             { id: 101, name: "拉莫斯琴費茲", engName: "Ramos Gin Fizz", category: "classic", base: "琴酒", type: "Shake", tags: ["經典", "費工", "綿密"], icon: "fa-glass-water", color: "text-white", ingredients: ["琴酒 45ml", "檸檬汁 15ml", "萊姆汁 15ml", "糖漿 20ml", "鮮奶油 30ml", "蛋白 1顆", "橙花水 3滴", "蘇打水 補滿"], method: "除蘇打水外所有材料Dry Shake至起泡，再加冰塊Hard Shake至少3-5分鐘。過濾倒入高球杯，最後緩慢倒入蘇打水使泡沫升起。", highlight: "調酒師的夢魘，但有著如舒芙蕾般綿密的完美口感。" }, { id: 102, name: "馬丁尼", engName: "Martini", category: "classic", base: "琴酒", type: "Stir", tags: ["經典", "酒感重", "優雅"], icon: "fa-martini-glass", color: "text-white", ingredients: ["琴酒 60ml", "不甜苦艾酒 (Dry Vermouth) 15ml", "橄欖或檸檬皮"], method: "將琴酒與苦艾酒加入混酒杯，加滿冰塊攪拌均勻至極度冰冷。濾冰倒入馬丁尼杯，以橄欖裝飾。", highlight: "雞尾酒之王，越簡單的材料越考驗功力。" }, { id: 103, name: "琴蕾", engName: "Gimlet", category: "classic", base: "琴酒", type: "Shake", tags: ["經典", "酸甜", "清爽"], icon: "fa-martini-glass-citrus", color: "text-green-400", ingredients: ["琴酒 60ml", "鮮榨萊姆汁 20ml", "糖漿 15ml"], method: "將所有材料與冰塊放入搖酒器中，用力搖盪均勻後，濾冰倒入淺碟香檳杯或馬丁尼杯。", highlight: "早期英國水手用來防壞血病的經典配方。" }, { id: 104, name: "內格羅尼", engName: "Negroni", category: "classic", base: "琴酒", type: "Stir", tags: ["經典", "苦甜", "開胃"], icon: "fa-glass-whiskey", color: "text-red-500", ingredients: ["琴酒 30ml", "金巴利 (Campari) 30ml", "甜苦艾酒 (Sweet Vermouth) 30ml", "柳橙皮"], method: "將所有酒類倒入加有大冰塊的岩石杯中，均勻攪拌。最後噴灑柳橙皮油並投入杯中。", highlight: "苦中帶甜的成人風味，絕佳的餐前酒。" }, { id: 105, name: "湯姆柯林斯", engName: "Tom Collins", category: "classic", base: "琴酒", type: "Build", tags: ["經典", "清爽", "氣泡"], icon: "fa-glass-water", color: "text-yellow-300", ingredients: ["琴酒 45ml", "檸檬汁 30ml", "糖漿 15ml", "蘇打水 補滿"], method: "在高球杯中加入琴酒、檸檬汁與糖漿，加滿冰塊後攪拌，最後補滿蘇打水並輕輕拌勻。", highlight: "歷史悠久的解渴聖品，如同成人的氣泡檸檬水。" }, { id: 106, name: "琴通寧", engName: "Gin & Tonic", category: "classic", base: "琴酒", type: "Build", tags: ["經典", "氣泡", "清爽"], icon: "fa-glass-water", color: "text-blue-300", ingredients: ["琴酒 45ml", "通寧水 補滿", "萊姆角 1-2塊"], method: "高球杯加滿冰塊，倒入琴酒，輕輕擠入萊姆汁並將萊姆角投入，最後補滿通寧水稍作攪拌。", highlight: "最純粹的琴酒飲法，微苦的通寧水完美襯托杜松子香氣。" }, { id: 107, name: "白佳人", engName: "White Lady", category: "classic", base: "琴酒", type: "Shake", tags: ["經典", "柑橘", "滑順"], icon: "fa-martini-glass", color: "text-gray-200", ingredients: ["琴酒 45ml", "橙酒 (Cointreau) 15ml", "檸檬汁 15ml"], method: "所有材料加冰用力搖盪，濾冰倒入馬丁尼杯中。", highlight: "口感輕盈滑順，帶有迷人的柑橘與杜松子香。" }, { id: 108, name: "三葉草俱樂部", engName: "Clover Club", category: "classic", base: "琴酒", type: "Shake", tags: ["經典", "果香", "綿密"], icon: "fa-leaf", color: "text-pink-500", ingredients: ["琴酒 45ml", "覆盆子糖漿 15ml", "檸檬汁 15ml", "蛋白 1顆"], method: "所有材料先 Dry Shake 起泡，再加入冰塊 Hard Shake，濾冰倒入淺碟香檳杯。", highlight: "迷人的粉紅色澤與濃郁覆盆子香，加上綿密的泡沫。" }, { id: 109, name: "琴費茲", engName: "Gin Fizz", category: "classic", base: "琴酒", type: "Shake", tags: ["經典", "氣泡", "清爽"], icon: "fa-glass-water", color: "text-white", ingredients: ["琴酒 45ml", "檸檬汁 20ml", "糖漿 15ml", "蘇打水 補滿"], method: "將琴酒、檸檬、糖漿加冰搖盪均勻，濾入高球杯中，補滿冰塊與蘇打水。", highlight: "拉莫斯琴費茲的基礎原型，清爽酸甜且容易製作。" }, { id: 110, name: "南方", engName: "Southside", category: "classic", base: "琴酒", type: "Shake", tags: ["經典", "薄荷", "清涼"], icon: "fa-leaf", color: "text-green-400", ingredients: ["琴酒 60ml", "萊姆汁 20ml", "糖漿 15ml", "薄荷葉 6-8片"], method: "薄荷葉輕拍後與所有材料放入搖酒器，加冰搖盪，濾入馬丁尼杯中。", highlight: "可以理解為「琴酒版的莫西多」，但通常不加氣泡水，非常清涼。" }, { id: 111, name: "粉紅佳人", engName: "Pink Lady", category: "classic", base: "琴酒", type: "Shake", tags: ["經典", "石榴", "綿密"], icon: "fa-martini-glass", color: "text-rose-400", ingredients: ["琴酒 45ml", "石榴糖漿 15ml", "檸檬汁 15ml", "蛋白 1顆"], method: "所有材料先 Dry Shake 起泡，再加入冰塊 Hard Shake，濾冰倒入淺碟香檳杯。", highlight: "早年專為女性設計的經典，鮮豔的粉紅色與綿密口感。" },
-            { id: 201, name: "老時髦", engName: "Old Fashioned", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "酒感重", "成熟"], icon: "fa-glass-whiskey", color: "text-amber-600", ingredients: ["波本或黑麥威士忌 60ml", "方糖 1顆 (或糖漿 5ml)", "安格斯特拉苦精 2-3滴", "少許水", "柳橙皮與櫻桃"], method: "在岩石杯中將方糖、苦精與少許水搗碎溶解。加入大冰塊與威士忌，攪拌 20-30 圈。噴灑柳橙皮油。", highlight: "最古老的雞尾酒形式，品味威士忌最優雅的姿態。" }, { id: 202, name: "曼哈頓", engName: "Manhattan", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "酒感重", "甜美"], icon: "fa-martini-glass", color: "text-red-600", ingredients: ["黑麥威士忌 60ml", "甜苦艾酒 30ml", "安格斯特拉苦精 2滴", "酒漬櫻桃"], method: "將威士忌、甜苦艾酒與苦精加入混酒杯，加滿冰塊攪拌均勻。濾入馬丁尼杯，以櫻桃裝飾。", highlight: "雞尾酒之后，甜苦艾酒的草藥甜味與威士忌完美交融。" }, { id: 203, name: "威士忌酸酒", engName: "Whiskey Sour", category: "classic", base: "威士忌", type: "Shake", tags: ["經典", "酸甜", "綿密"], icon: "fa-glass-whiskey", color: "text-yellow-500", ingredients: ["波本威士忌 60ml", "檸檬汁 30ml", "糖漿 15ml", "蛋白 1顆", "安格斯特拉苦精 (裝飾)"], method: "所有材料 Dry Shake 起泡後，加冰塊 Hard Shake。濾入裝有大冰塊的岩石杯，滴上苦精拉花。", highlight: "酸甜平衡的極致，加入蛋白讓口感如絲綢般滑順。" }, { id: 204, name: "高球", engName: "Highball", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "氣泡", "解渴"], icon: "fa-glass-water", color: "text-amber-400", ingredients: ["威士忌 45ml", "蘇打水 補滿", "檸檬角 (選配)"], method: "高球杯加滿冰塊，倒入威士忌攪拌降溫，緩慢倒入蘇打水，最後輕拉一圈混合。", highlight: "日式酒吧的靈魂，考驗冰塊、溫度與氣泡保存的極簡調酒。" }, { id: 205, name: "薄荷茱莉普", engName: "Mint Julep", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "清涼", "薄荷"], icon: "fa-leaf", color: "text-green-500", ingredients: ["波本威士忌 60ml", "新鮮薄荷葉 8-10片", "糖漿 15ml", "大量碎冰"], method: "在杯底輕輕搗壓薄荷葉與糖漿釋放香氣。加入半杯碎冰，倒入波本攪拌。再加滿碎冰堆成雪錐狀。", highlight: "美國南方經典，炎炎夏日的最佳威士忌解藥。" }, { id: 206, name: "花花公子", engName: "Boulevardier", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "苦甜", "濃郁"], icon: "fa-glass-whiskey", color: "text-red-500", ingredients: ["波本威士忌 45ml", "金巴利 (Campari) 30ml", "甜苦艾酒 30ml", "柳橙皮"], method: "將所有酒類倒入加有大冰塊的岩石杯中，均勻攪拌。最後噴灑柳橙皮油並投入杯中。", highlight: "可以理解為「威士忌版的內格羅尼」，更具溫暖的木質調。" }, { id: 207, name: "教父", engName: "Godfather", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "甜美", "酒感重"], icon: "fa-glass-whiskey", color: "text-yellow-600", ingredients: ["威士忌 45ml", "杏仁利口酒 (Amaretto) 15ml"], method: "在岩石杯中加入大冰塊，倒入兩種酒液，攪拌均勻即可。", highlight: "充滿濃郁的杏仁與烤堅果香氣，如電影教父般沉穩迷人。" }, { id: 208, name: "紐約", engName: "New York", category: "classic", base: "威士忌", type: "Shake", tags: ["經典", "果香", "酸甜"], icon: "fa-martini-glass", color: "text-rose-500", ingredients: ["波本或黑麥威士忌 45ml", "檸檬汁 15ml", "石榴糖漿 10ml", "糖漿 少許"], method: "所有材料加冰塊搖盪均勻，濾冰倒入馬丁尼杯中。", highlight: "美麗的橘紅色澤，威士忌與石榴糖漿碰撞出的迷人果香。" }, { id: 209, name: "威士忌可樂", engName: "Jack & Coke", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "派驚", "氣泡"], icon: "fa-glass-water", color: "text-amber-900", ingredients: ["威士忌 (通常為 Jack Daniel's) 45ml", "可樂 補滿", "檸檬角 1塊"], method: "高球杯加冰塊，倒入威士忌，補滿可樂，擠入檸檬角。", highlight: "全世界派對上最常見的威士忌飲法，簡單暴力。" }, { id: 210, name: "約翰柯林斯", engName: "John Collins", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "清爽", "解渴"], icon: "fa-glass-water", color: "text-yellow-400", ingredients: ["波本威士忌 45ml", "檸檬汁 30ml", "糖漿 15ml", "蘇打水 補滿"], method: "在高球杯中加入威士忌、檸檬汁與糖漿，加滿冰塊攪拌，最後補滿蘇打水。", highlight: "也就是威士忌版本的 Tom Collins，清爽暢快。" },
+            { id: 201, name: "老時髦", engName: "Old Fashioned", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "酒感重", "成熟"], icon: "fa-glass-whiskey", color: "text-amber-600", ingredients: ["波本或黑麥威士忌 60ml", "方糖 1顆 (或糖漿 5ml)", "安格斯特拉苦精 2-3滴", "少許水", "柳橙皮與櫻桃"], method: "在岩石杯中將方糖、苦精與少許水搗碎溶解。加入大冰塊與威士忌，攪拌 20-30 圈。噴灑柳橙皮油。", highlight: "最古老的雞尾酒形式，品味威士忌最優雅的姿態。" }, { id: 202, name: "曼哈頓", engName: "Manhattan", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "酒感重", "甜美"], icon: "fa-martini-glass", color: "text-red-600", ingredients: ["黑麥威士忌 60ml", "甜苦艾酒 30ml", "安格斯特拉苦精 2滴", "酒漬櫻桃"], method: "將威士忌、甜苦艾酒與苦精加入混酒杯，加滿冰塊攪拌均勻。濾入馬丁尼杯，以櫻桃裝飾。", highlight: "雞尾酒之后，甜苦艾酒的草藥甜味與威士忌完美交融。" }, { id: 203, name: "威士忌酸酒", engName: "Whiskey Sour", category: "classic", base: "威士忌", type: "Shake", tags: ["經典", "酸甜", "綿密"], icon: "fa-glass-whiskey", color: "text-yellow-500", ingredients: ["波本威士忌 60ml", "檸檬汁 30ml", "糖漿 15ml", "蛋白 1顆", "安格斯特拉苦精 (裝飾)"], method: "所有材料 Dry Shake 起泡後，加冰塊 Hard Shake。濾入裝有大冰塊的岩石杯，滴上苦精拉花。", highlight: "酸甜平衡的極致，加入蛋白讓口感如絲綢般滑順。" }, { id: 204, name: "高球", engName: "Highball", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "氣泡", "解渴"], icon: "fa-glass-water", color: "text-amber-400", ingredients: ["威士忌 45ml", "蘇打水 補滿", "檸檬角 (選配)"], method: "高球杯加滿冰塊，倒入威士忌攪拌降溫，緩慢倒入蘇打水，最後輕拉一圈混合。", highlight: "日式酒吧的靈魂，考驗冰塊、溫度與氣泡保存的極簡調酒。" }, { id: 205, name: "薄荷茱莉普", engName: "Mint Julep", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "清涼", "薄荷"], icon: "fa-leaf", color: "text-green-500", ingredients: ["波本威士忌 60ml", "新鮮薄荷葉 8-10片", "糖漿 15ml", "大量碎冰"], method: "在杯底輕輕搗壓薄荷葉與糖漿釋放香氣。加入半杯碎冰，倒入波本攪拌。再加滿碎冰堆成雪錐狀。", highlight: "美國南方經典，炎炎夏日的最佳威士忌解藥。" }, { id: 206, name: "花花公子", engName: "Boulevardier", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "苦甜", "濃郁"], icon: "fa-glass-whiskey", color: "text-red-500", ingredients: ["波本威士忌 45ml", "金巴利 (Campari) 30ml", "甜苦艾酒 30ml", "柳橙皮"], method: "將所有酒類倒入加有大冰塊的岩石杯中，均勻攪拌。最後噴灑柳橙皮油並投入杯中。", highlight: "可以理解為「威士忌版的內格羅尼」，更具溫暖的木質調。" }, { id: 207, name: "教父", engName: "Godfather", category: "classic", base: "威士忌", type: "Stir", tags: ["經典", "甜美", "酒感重"], icon: "fa-glass-whiskey", color: "text-yellow-600", ingredients: ["威士忌 45ml", "杏仁利口酒 (Amaretto) 15ml"], method: "在岩石杯中加入大冰塊，倒入兩種酒液，攪拌均勻即可。", highlight: "充滿濃郁的杏仁與烤堅果香氣，如電影教父般沉穩迷人。" }, { id: 208, name: "紐約", engName: "New York", category: "classic", base: "威士忌", type: "Shake", tags: ["經典", "果香", "酸甜"], icon: "fa-martini-glass", color: "text-rose-500", ingredients: ["波本或黑麥威士忌 45ml", "檸檬汁 15ml", "石榴糖漿 10ml", "糖漿 少許"], method: "所有材料加冰塊搖盪均勻，濾冰倒入馬丁尼杯中。", highlight: "美麗的橘紅色澤，威士忌與石榴糖漿碰撞出的迷人果香。" }, { id: 209, name: "威士忌可樂", engName: "Jack & Coke", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "派對", "氣泡"], icon: "fa-glass-water", color: "text-amber-900", ingredients: ["威士忌 (通常為 Jack Daniel's) 45ml", "可樂 補滿", "檸檬角 1塊"], method: "高球杯加冰塊，倒入威士忌，補滿可樂，擠入檸檬角。", highlight: "全世界派對上最常見的威士忌飲法，簡單暴力。" }, { id: 210, name: "約翰柯林斯", engName: "John Collins", category: "classic", base: "威士忌", type: "Build", tags: ["經典", "清爽", "解渴"], icon: "fa-glass-water", color: "text-yellow-400", ingredients: ["波本威士忌 45ml", "檸檬汁 30ml", "糖漿 15ml", "蘇打水 補滿"], method: "在高球杯中加入威士忌、檸檬汁與糖漿，加滿冰塊攪拌，最後補滿蘇打水。", highlight: "也就是威士忌版本的 Tom Collins，清爽暢快。" },
             { id: 301, name: "莫西多", engName: "Mojito", category: "classic", base: "萊姆酒", type: "Build", tags: ["經典", "清爽", "薄荷"], icon: "fa-leaf", color: "text-green-400", ingredients: ["白萊姆酒 60ml", "新鮮薄荷葉 10-12片", "萊姆半顆 (切塊)", "糖 2匙", "蘇打水 補滿"], method: "在杯底將萊姆塊與糖輕輕搗壓出汁，加入薄荷葉輕拍。加入碎冰與萊姆酒攪拌，最後補滿蘇打水。", highlight: "最著名的古巴調酒，充滿薄荷與萊姆的清涼感。" }, { id: 302, name: "黛綺麗", engName: "Daiquiri", category: "classic", base: "萊姆酒", type: "Shake", tags: ["經典", "酸甜", "清爽"], icon: "fa-martini-glass-citrus", color: "text-yellow-300", ingredients: ["白萊姆酒 60ml", "鮮榨萊姆汁 20ml", "糖漿 15ml"], method: "將所有材料與冰塊放入搖酒器中，用力搖盪均勻後，濾冰倒入淺碟香檳杯。", highlight: "萊姆酒的終極試金石，最完美的酸甜平衡。" }, { id: 303, name: "邁泰", engName: "Mai Tai", category: "classic", base: "萊姆酒", type: "Shake", tags: ["經典", "Tiki", "熱帶"], icon: "fa-umbrella-beach", color: "text-orange-400", ingredients: ["萊姆酒 (一黑一白佳) 共 60ml", "橙酒 (Cointreau) 15ml", "杏仁糖漿 (Orgeat) 15ml", "萊姆汁 20ml", "薄荷葉裝飾"], method: "所有材料加冰用力搖盪，連同冰塊一起倒入岩石杯或 Tiki 杯中。以大把薄荷與萊姆皮裝飾。", highlight: "Tiki 調酒的王者，濃郁的杏仁與萊姆酒香交織。" }, { id: 304, name: "鳳梨可樂達", engName: "Pina Colada", category: "classic", base: "萊姆酒", type: "Blend", tags: ["經典", "熱帶", "濃郁"], icon: "fa-ice-cream", color: "text-yellow-200", ingredients: ["白萊姆酒 45ml", "椰漿 45ml", "鳳梨汁 90ml"], method: "將所有材料與適量冰塊放入果汁機打成冰沙（或用力搖盪），倒入高球杯，以鳳梨片裝飾。", highlight: "波多黎各的國酒，充滿度假風情的椰香與鳳梨味。" }, { id: 305, name: "自由古巴", engName: "Cuba Libre", category: "classic", base: "萊姆酒", type: "Build", tags: ["經典", "可樂", "解渴"], icon: "fa-glass-water", color: "text-amber-900", ingredients: ["萊姆酒 45ml", "可樂 補滿", "檸檬角 1-2塊"], method: "高球杯加冰塊，擠入檸檬汁並投入檸檬角，倒入萊姆酒，最後補滿可樂。", highlight: "慶祝古巴獨立的經典飲品，檸檬是不可或缺的靈魂。" }, { id: 306, name: "月黑風高", engName: "Dark 'n' Stormy", category: "classic", base: "萊姆酒", type: "Build", tags: ["經典", "辛辣", "氣泡"], icon: "fa-bolt", color: "text-amber-700", ingredients: ["深色萊姆酒 45ml", "薑汁啤酒 120ml", "萊姆角"], method: "在高球杯中加滿冰塊，先倒入薑汁啤酒，再將深色萊姆酒輕輕浮在最上層，擠入萊姆角。", highlight: "加勒比海的風暴，薑汁的辛辣與深色萊姆酒的糖蜜香絕配。" }, { id: 307, name: "萊姆酒酸酒", engName: "Rum Sour", category: "classic", base: "萊姆酒", type: "Shake", tags: ["經典", "酸甜", "滑順"], icon: "fa-martini-glass", color: "text-yellow-200", ingredients: ["萊姆酒 60ml", "檸檬汁 30ml", "糖漿 15ml", "蛋白 1顆 (選配)"], method: "若加蛋白則先 Dry Shake，再加冰 Hard Shake 濾入杯中。", highlight: "把戴綺麗的萊姆換成檸檬，更能突顯萊姆酒的甘蔗甜味。" }, { id: 308, name: "藍色夏威夷", engName: "Blue Hawaiian", category: "classic", base: "萊姆酒", type: "Shake", tags: ["經典", "視覺系", "椰香"], icon: "fa-umbrella-beach", color: "text-blue-400", ingredients: ["白萊姆酒 30ml", "藍柑橘酒 15ml", "椰子香甜酒 (Malibu或椰漿) 15ml", "鳳梨汁 60ml"], method: "所有材料加冰塊搖盪均勻，倒入裝有冰塊的高球杯中。", highlight: "鮮豔亮眼的湛藍色澤，充滿熱帶海島風情的味道。" }, { id: 309, name: "叢林鳥", engName: "Jungle Bird", category: "classic", base: "萊姆酒", type: "Shake", tags: ["經典", "Tiki", "微苦"], icon: "fa-kiwi-bird", color: "text-red-500", ingredients: ["深色萊姆酒 45ml", "金巴利 (Campari) 20ml", "鳳梨汁 45ml", "萊姆汁 15ml", "糖漿 15ml"], method: "所有材料加冰用力搖盪，過濾倒入加有大冰塊的岩石杯中。", highlight: "少數帶有明顯苦味的 Tiki 調酒，金巴利與鳳梨出乎意料的合拍。" }, { id: 310, name: "殖民者潘趣", engName: "Planter's Punch", category: "classic", base: "萊姆酒", type: "Shake", tags: ["經典", "果香", "重酒感"], icon: "fa-cocktail", color: "text-orange-500", ingredients: ["深色萊姆酒 60ml", "柳橙汁 30ml", "鳳梨汁 30ml", "檸檬汁 15ml", "石榴糖漿 10ml", "安格斯特拉苦精 2滴"], method: "所有材料加冰搖盪，濾入加滿碎冰的颶風杯或高球杯中。", highlight: "加勒比海地區的經典潘趣酒，果汁豐富但酒感意外扎實。" },
             { id: 401, name: "柯夢波丹", engName: "Cosmopolitan", category: "classic", base: "伏特加", type: "Shake", tags: ["經典", "酸甜", "都會"], icon: "fa-martini-glass-citrus", color: "text-pink-500", ingredients: ["檸檬或原味伏特加 45ml", "橙酒 (Cointreau) 15ml", "蔓越莓汁 30ml", "鮮榨萊姆汁 15ml"], method: "將所有材料與冰塊放入搖酒器中，用力搖盪均勻後，濾冰倒入馬丁尼杯，可稍微火烤橙皮擠出精油。", highlight: "慾望城市帶起的都會粉紅旋風，酸甜莓果香極度討喜。" }, { id: 402, name: "血腥瑪麗", engName: "Bloody Mary", category: "classic", base: "伏特加", type: "Build", tags: ["經典", "鹹鮮", "醒酒"], icon: "fa-pepper-hot", color: "text-red-600", ingredients: ["伏特加 45ml", "番茄汁 120ml", "檸檬汁 15ml", "辣醬 (Tabasco) 數滴", "烏斯特醬 數滴", "胡椒、鹽巴適量", "西芹條裝飾"], method: "在高球杯中加入調味料與檸檬汁拌勻，加入冰塊、伏特加與番茄汁，用西芹條攪拌。", highlight: "傳說中的解宿醉聖品，喝起來像是一碗冷湯的高湯調酒。" }, { id: 403, name: "白色俄羅斯", engName: "White Russian", category: "classic", base: "伏特加", type: "Build", tags: ["經典", "甜美", "奶香"], icon: "fa-glass-whiskey", color: "text-white", ingredients: ["伏特加 45ml", "咖啡利口酒 (Kahlua) 30ml", "鮮奶油或全脂牛奶 30ml"], method: "在岩石杯中加冰，倒入伏特加與咖啡利口酒稍微攪拌。最後將鮮奶油輕輕倒在表面形成漸層。", highlight: "電影《謀殺綠腳趾》主角的最愛，像是微醺的成人版冰拿鐵。" }, { id: 404, name: "黑色俄羅斯", engName: "Black Russian", category: "classic", base: "伏特加", type: "Build", tags: ["經典", "甜烈", "咖啡"], icon: "fa-glass-whiskey", color: "text-amber-900", ingredients: ["伏特加 45ml", "咖啡利口酒 (Kahlua) 20ml"], method: "在岩石杯中加入大冰塊，倒入兩種酒液，攪拌均勻即可。", highlight: "去除了鮮奶油的掩護，更直接、強烈的咖啡酒香衝擊。" }, { id: 405, name: "濃縮咖啡馬丁尼", engName: "Espresso Martini", category: "classic", base: "伏特加", type: "Shake", tags: ["經典", "提神", "濃郁"], icon: "fa-coffee", color: "text-amber-900", ingredients: ["伏特加 45ml", "咖啡利口酒 15ml", "Espresso (放涼) 30ml", "糖漿 (選配)"], method: "所有材料加冰用力搖盪 (需搖久一點打出泡沫)，濾冰倒入馬丁尼杯，以三顆咖啡豆裝飾。", highlight: "「Wake me up, and then f**k me up.」最受歡迎的派對提神神飲。" }, { id: 406, name: "莫斯科驢子", engName: "Moscow Mule", category: "classic", base: "伏特加", type: "Build", tags: ["經典", "薑味", "清爽"], icon: "fa-horse", color: "text-amber-300", ingredients: ["伏特加 45ml", "薑汁汽水或啤酒 120ml", "萊姆汁 15ml"], method: "在銅杯或高球杯中加滿冰塊，倒入伏特加與萊姆汁，最後補滿薑汁汽水。", highlight: "帶有清爽薑味與萊姆酸香的經典，傳統上必須使用銅杯裝盛。" }, { id: 407, name: "神風特攻隊", engName: "Kamikaze", category: "classic", base: "伏特加", type: "Shake", tags: ["經典", "酸甜", "俐落"], icon: "fa-plane", color: "text-yellow-300", ingredients: ["伏特加 30ml", "橙酒 (Cointreau) 30ml", "萊姆汁 30ml"], method: "將所有材料與冰塊放入搖酒器中，用力搖盪均勻後，濾冰倒入岩石杯或 Shot 杯。", highlight: "伏特加版的瑪格麗特，清爽俐落卻能讓人迅速醉倒。" }, { id: 408, name: "檸檬滴", engName: "Lemon Drop", category: "classic", base: "伏特加", type: "Shake", tags: ["經典", "酸甜", "順口"], icon: "fa-lemon", color: "text-yellow-400", ingredients: ["伏特加 45ml", "橙酒 15ml", "檸檬汁 20ml", "糖漿 10ml", "杯口沾一圈砂糖"], method: "準備糖口杯。將所有材料加冰搖盪，濾冰倒入馬丁尼杯。", highlight: "喝起來就像是融化的檸檬糖，酸甜討喜極易入口。" }, { id: 409, name: "螺絲起子", engName: "Screwdriver", category: "classic", base: "伏特加", type: "Build", tags: ["經典", "果香", "極簡"], icon: "fa-glass-water", color: "text-orange-400", ingredients: ["伏特加 45ml", "柳橙汁 補滿"], method: "高球杯加滿冰塊，倒入伏特加，補滿柳橙汁，攪拌均勻即可。", highlight: "最純粹的伏特加調酒，傳說中工人們用螺絲起子攪拌而得名。" }, { id: 410, name: "鹹狗", engName: "Salty Dog", category: "classic", base: "伏特加", type: "Build", tags: ["經典", "果香", "鹽口"], icon: "fa-dog", color: "text-rose-300", ingredients: ["伏特加 45ml", "葡萄柚汁 補滿", "杯口半圈鹽巴"], method: "準備鹽口杯，加冰塊。倒入伏特加，補滿葡萄柚汁並輕輕攪拌。", highlight: "葡萄柚的微苦與杯緣的鹹味，讓伏特加變得無比順口。" },
             { id: 501, name: "瑪格麗特", engName: "Margarita", category: "classic", base: "龍舌蘭", type: "Shake", tags: ["經典", "酸甜", "鹽口"], icon: "fa-martini-glass-citrus", color: "text-green-300", ingredients: ["龍舌蘭 (Tequila) 45ml", "橙酒 (Cointreau) 15ml", "萊姆汁 20ml", "半圈鹽口杯"], method: "用萊姆抹過杯緣沾上鹽巴。其餘材料加冰搖盪均勻，濾入杯中。", highlight: "無人不知的龍舌蘭經典，鹽巴帶出了酒液的甜與柑橘的香。" }, { id: 502, name: "帕洛瑪", engName: "Paloma", category: "classic", base: "龍舌蘭", type: "Build", tags: ["經典", "氣泡", "微苦"], icon: "fa-glass-water", color: "text-pink-300", ingredients: ["龍舌蘭 45ml", "鮮榨萊姆汁 15ml", "少許鹽巴", "葡萄柚蘇打 補滿"], method: "在高球杯加冰，倒入龍舌蘭、萊姆汁與一小撮鹽巴，最後補滿葡萄柚蘇打輕拌。", highlight: "在墨西哥當地甚至比瑪格麗特更受歡迎的國民調酒。" }, { id: 503, name: "龍舌蘭日出", engName: "Tequila Sunrise", category: "classic", base: "龍舌蘭", type: "Build", tags: ["經典", "果香", "漸層"], icon: "fa-sun", color: "text-orange-500", ingredients: ["龍舌蘭 45ml", "柳橙汁 120ml", "石榴糖漿 10ml"], method: "在高球杯加冰，倒入龍舌蘭與柳橙汁拌勻。最後緩慢倒入石榴糖漿使其沉底形成漸層。", highlight: "搖滾樂團滾石的最愛，杯中的美麗日出漸層是其標誌。" }, { id: 504, name: "湯米瑪格麗特", engName: "Tommy's Margarita", category: "classic", base: "龍舌蘭", type: "Shake", tags: ["經典", "現代", "純粹"], icon: "fa-glass-whiskey", color: "text-yellow-300", ingredients: ["100% 藍龍舌蘭 60ml", "鮮榨萊姆汁 30ml", "龍舌蘭糖漿 (Agave Nectar) 15ml"], method: "將所有材料加冰搖盪，濾入加有大冰塊的岩石杯中。(通常不沾鹽)", highlight: "捨棄了橙酒，完全展現出優質龍舌蘭酒原始風味的現代經典。" }, { id: 505, name: "龍舌蘭酸酒", engName: "Tequila Sour", category: "classic", base: "龍舌蘭", type: "Shake", tags: ["經典", "酸甜", "綿密"], icon: "fa-martini-glass-citrus", color: "text-yellow-200", ingredients: ["龍舌蘭 60ml", "檸檬汁 30ml", "糖漿 15ml", "蛋白 1顆", "苦精裝飾"], method: "所有材料 Dry Shake 起泡後，加冰塊 Hard Shake。濾入杯中。", highlight: "將威士忌換成龍舌蘭，帶來截然不同的草本與土壤氣息。" }, { id: 506, name: "巴坦加", engName: "Batanga", category: "classic", base: "龍舌蘭", type: "Build", tags: ["經典", "可樂", "墨西哥"], icon: "fa-glass-water", color: "text-amber-900", ingredients: ["龍舌蘭 45ml", "萊姆汁 15ml", "可樂 補滿", "鹽口杯"], method: "準備鹽口杯，加滿冰塊。倒入龍舌蘭與萊姆汁，補滿可樂。傳統上需用切萊姆的那把刀來攪拌。", highlight: "墨西哥版的自由古巴，杯緣的鹽巴是不可或缺的靈魂。" }, { id: 507, name: "鬥牛士", engName: "Matador", category: "classic", base: "龍舌蘭", type: "Shake", tags: ["經典", "熱帶", "果香"], icon: "fa-wine-glass", color: "text-yellow-400", ingredients: ["龍舌蘭 45ml", "鳳梨汁 60ml", "萊姆汁 15ml"], method: "將所有材料與冰塊放入搖酒器中，用力搖盪均勻後，濾冰倒入香檳杯或高球杯。", highlight: "鳳梨的甜味完美中和了龍舌蘭的嗆辣，非常適合夏天。" }, { id: 508, name: "藍色瑪格麗特", engName: "Blue Margarita", category: "classic", base: "龍舌蘭", type: "Shake", tags: ["經典", "視覺系", "酸甜"], icon: "fa-martini-glass", color: "text-blue-400", ingredients: ["龍舌蘭 45ml", "藍柑橘酒 15ml", "萊姆汁 20ml", "鹽口杯"], method: "準備鹽口杯。所有材料加冰搖盪均勻，濾入馬丁尼杯中。", highlight: "把一般的橙酒換成藍柑橘酒，創造出迷人的湛藍海洋色。" }, { id: 509, name: "勇敢公牛", engName: "Brave Bull", category: "classic", base: "龍舌蘭", type: "Stir", tags: ["經典", "咖啡", "強烈"], icon: "fa-glass-whiskey", color: "text-stone-600", ingredients: ["龍舌蘭 45ml", "咖啡利口酒 (Kahlua) 20ml"], method: "在岩石杯中加入大冰塊，倒入兩種酒液，攪拌均勻即可。", highlight: "龍舌蘭版本的黑色俄羅斯，草本味與咖啡交織的獨特強烈口感。" }, { id: 510, name: "龍舌蘭通寧", engName: "T&T", category: "classic", base: "龍舌蘭", type: "Build", tags: ["經典", "氣泡", "清爽"], icon: "fa-glass-water", color: "text-blue-200", ingredients: ["龍舌蘭 45ml", "通寧水 補滿", "檸檬或萊姆角"], method: "高球杯加滿冰塊，倒入龍舌蘭，補滿通寧水並輕輕攪拌，擠入檸檬汁。", highlight: "快速且極度清爽的選擇，通寧水的微苦能很好的修飾龍舌蘭。" },
@@ -654,13 +630,154 @@
         // ==========================================
         // 3. 自訂彈窗與共用功能 (需先定義)
         // ==========================================
+        function escapeHtml(str) {
+            if (str === null || str === undefined) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function sanitizeUrl(url) {
+            if (!url || typeof url !== 'string') return '';
+            try {
+                const parsed = new URL(url.trim());
+                return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.href : '';
+            } catch (e) {
+                return '';
+            }
+        }
+
+        function safeSetStorage(key, value) {
+            try {
+                localStorage.setItem(key, value);
+                return { ok: true };
+            } catch (e) {
+                return { ok: false, error: e };
+            }
+        }
+
+        function safeGetStorage(key, fallback = null) {
+            try {
+                const val = localStorage.getItem(key);
+                return val !== null ? val : fallback;
+            } catch (e) {
+                return fallback;
+            }
+        }
+
+        function safeGetStorageJson(key, fallback) {
+            try {
+                const raw = localStorage.getItem(key);
+                if (!raw) return fallback;
+                return JSON.parse(raw);
+            } catch (e) {
+                return fallback;
+            }
+        }
+
+        function openModalAnimated(modalOrId) {
+            const m = typeof modalOrId === 'string' ? document.getElementById(modalOrId) : modalOrId;
+            if (!m) return;
+            const existingTimer = modalTimers.get(m);
+            if (existingTimer) {
+                clearTimeout(existingTimer);
+                modalTimers.delete(m);
+            }
+            m.classList.remove('hidden');
+            const timer = setTimeout(() => {
+                m.classList.remove('opacity-0');
+                modalTimers.delete(m);
+            }, 10);
+            modalTimers.set(m, timer);
+        }
+
+        function closeModalAnimated(modalOrId, duration = 300) {
+            const m = typeof modalOrId === 'string' ? document.getElementById(modalOrId) : modalOrId;
+            if (!m) return;
+            const existingTimer = modalTimers.get(m);
+            if (existingTimer) {
+                clearTimeout(existingTimer);
+                modalTimers.delete(m);
+            }
+            m.classList.add('opacity-0');
+            const timer = setTimeout(() => {
+                m.classList.add('hidden');
+                modalTimers.delete(m);
+            }, duration);
+            modalTimers.set(m, timer);
+        }
+
+        function compressImageToDataUrl(file, maxDim = 800, quality = 0.82) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onerror = () => reject(new Error('讀取圖片失敗'));
+                reader.onload = (e) => {
+                    const originalDataUrl = e.target.result;
+                    const img = new Image();
+                    img.onerror = () => reject(new Error('圖片格式無效'));
+                    img.onload = () => {
+                        let { width, height } = img;
+                        if (width <= maxDim && height <= maxDim && file.size <= 500 * 1024) {
+                            resolve({ dataUrl: originalDataUrl, compressed: false });
+                            return;
+                        }
+                        if (width > maxDim || height > maxDim) {
+                            if (width >= height) {
+                                height = Math.round((height * maxDim) / width);
+                                width = maxDim;
+                            } else {
+                                width = Math.round((width * maxDim) / height);
+                                height = maxDim;
+                            }
+                        }
+                        const canvas = document.createElement('canvas');
+                        canvas.width = width;
+                        canvas.height = height;
+                        const ctx = canvas.getContext('2d');
+                        if (!ctx) {
+                            resolve({ dataUrl: originalDataUrl, compressed: false });
+                            return;
+                        }
+                        ctx.drawImage(img, 0, 0, width, height);
+                        const compressedUrl = canvas.toDataURL('image/jpeg', quality);
+                        const useCompressed = compressedUrl.length < originalDataUrl.length;
+                        resolve({
+                            dataUrl: useCompressed ? compressedUrl : originalDataUrl,
+                            compressed: useCompressed
+                        });
+                    };
+                    img.src = originalDataUrl;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        function dismissPreviousDialog() {
+            if (activeDialogCancel) {
+                const cancelFn = activeDialogCancel;
+                activeDialogCancel = null;
+                cancelFn();
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape') return;
+            const dialogModal = document.getElementById('custom-dialog-modal');
+            if (dialogModal && !dialogModal.classList.contains('hidden')) {
+                window.closeCustomDialog();
+            }
+        });
+
         window.getBaseEnglish = function(base) {
             return window.baseSpiritMap[base] || base || 'Special';
         };
 
         window.customAlert = (message, title = "提示") => {
+            dismissPreviousDialog();
             return new Promise(resolve => {
-                const m = document.getElementById('custom-dialog-modal');
                 document.getElementById('dialog-title').textContent = title;
                 document.getElementById('dialog-message').textContent = message;
                 const input = document.getElementById('dialog-input');
@@ -670,20 +787,21 @@
                 const confirmBtn = document.getElementById('dialog-confirm-btn');
                 
                 cancelBtn.classList.add('hidden');
+                activeDialogCancel = () => resolve(true);
                 
                 confirmBtn.onclick = () => {
-                    window.closeCustomDialog();
+                    activeDialogCancel = null;
+                    closeModalAnimated('custom-dialog-modal');
                     resolve(true);
                 };
                 
-                m.classList.remove('hidden');
-                setTimeout(() => m.classList.remove('opacity-0'), 10);
+                openModalAnimated('custom-dialog-modal');
             });
         };
 
         window.customConfirm = (message, title = "確認") => {
+            dismissPreviousDialog();
             return new Promise(resolve => {
-                const m = document.getElementById('custom-dialog-modal');
                 document.getElementById('dialog-title').textContent = title;
                 document.getElementById('dialog-message').textContent = message;
                 const input = document.getElementById('dialog-input');
@@ -693,24 +811,26 @@
                 const confirmBtn = document.getElementById('dialog-confirm-btn');
                 
                 cancelBtn.classList.remove('hidden');
+                activeDialogCancel = () => resolve(false);
                 
                 cancelBtn.onclick = () => {
-                    window.closeCustomDialog();
+                    activeDialogCancel = null;
+                    closeModalAnimated('custom-dialog-modal');
                     resolve(false);
                 };
                 confirmBtn.onclick = () => {
-                    window.closeCustomDialog();
+                    activeDialogCancel = null;
+                    closeModalAnimated('custom-dialog-modal');
                     resolve(true);
                 };
                 
-                m.classList.remove('hidden');
-                setTimeout(() => m.classList.remove('opacity-0'), 10);
+                openModalAnimated('custom-dialog-modal');
             });
         };
 
         window.customPrompt = (message, title = "輸入", type = "text", defaultValue = "") => {
+            dismissPreviousDialog();
             return new Promise(resolve => {
-                const m = document.getElementById('custom-dialog-modal');
                 document.getElementById('dialog-title').textContent = title;
                 document.getElementById('dialog-message').textContent = message;
                 const input = document.getElementById('dialog-input');
@@ -722,33 +842,43 @@
                 const confirmBtn = document.getElementById('dialog-confirm-btn');
                 
                 cancelBtn.classList.remove('hidden');
+                activeDialogCancel = () => resolve(null);
                 
                 cancelBtn.onclick = () => {
-                    window.closeCustomDialog();
+                    activeDialogCancel = null;
+                    closeModalAnimated('custom-dialog-modal');
                     resolve(null);
                 };
                 confirmBtn.onclick = () => {
-                    window.closeCustomDialog();
+                    activeDialogCancel = null;
+                    closeModalAnimated('custom-dialog-modal');
                     resolve(input.value);
                 };
                 
-                m.classList.remove('hidden');
-                setTimeout(() => m.classList.remove('opacity-0'), 10);
+                openModalAnimated('custom-dialog-modal');
                 setTimeout(() => input.focus(), 100);
             });
         };
 
         window.closeCustomDialog = () => {
-            const m = document.getElementById('custom-dialog-modal');
-            m.classList.add('opacity-0');
-            setTimeout(() => m.classList.add('hidden'), 300);
+            if (activeDialogCancel) {
+                const cancelFn = activeDialogCancel;
+                activeDialogCancel = null;
+                cancelFn();
+            }
+            closeModalAnimated('custom-dialog-modal');
         };
 
         window.showToast = function(msg, timeout = 3000) { 
-            const t = document.getElementById('toast'); 
+            const t = document.getElementById('toast');
+            if (!t) return;
+            if (toastTimer) clearTimeout(toastTimer);
             t.textContent = msg; 
             t.className = 'show'; 
-            setTimeout(() => t.className = '', timeout); 
+            toastTimer = setTimeout(() => {
+                t.className = '';
+                toastTimer = null;
+            }, timeout); 
         };
 
         // ==========================================
@@ -756,17 +886,20 @@
         // ==========================================
         window.checkLogin = function() {
             // 強制每次登入都要驗證 (不自動讀取 localStorage)
+            isLoggingIn = false;
             window.currentUser = { name: '', role: 'guest' };
             document.getElementById('login-name-input').value = '';
             document.getElementById('login-modal').classList.remove('hidden');
         };
 
         window.loginAsGuest = function() {
+            if (isLoggingIn) return;
             const name = document.getElementById('login-name-input').value.trim();
             if (!name) {
                 window.customAlert('請輸入一個專屬的稱號！');
                 return;
             }
+            isLoggingIn = true;
             window.currentUser = { name: name, role: 'guest' };
             
             document.getElementById('login-modal').classList.add('opacity-0');
@@ -778,8 +911,11 @@
         };
 
         window.loginAsBartender = async function() {
+            if (isLoggingIn) return;
             const pwd = await window.customPrompt('請輸入 Bartender 密碼：', '身分驗證', 'password');
             if (pwd === window.bartenderPassword) {
+                if (isLoggingIn) return;
+                isLoggingIn = true;
                 window.currentUser = { name: 'Bartender', role: 'bartender' };
                 
                 document.getElementById('login-modal').classList.add('opacity-0');
@@ -827,81 +963,90 @@
         window.toggleFab = function() { 
             const menu = document.getElementById('fab-menu'); 
             const mainBtn = document.getElementById('fab-main-btn'); 
-            const icon = document.getElementById('fab-icon'); 
             window.isFabOpen = !window.isFabOpen; 
             if (window.isFabOpen) { 
                 menu.classList.add('fab-menu-open'); 
                 mainBtn.classList.add('active'); 
-                icon.classList.remove('fa-plus'); 
-                icon.classList.add('fa-times'); 
             } else { 
                 menu.classList.remove('fab-menu-open'); 
                 mainBtn.classList.remove('active'); 
-                icon.classList.remove('fa-times'); 
-                icon.classList.add('fa-plus'); 
             } 
         };
 
         window.openOrdersList = function() { 
             if(window.isFabOpen) window.toggleFab(); 
-            const m = document.getElementById('orders-modal');
-            m.classList.remove('hidden'); 
-            setTimeout(() => m.classList.remove('opacity-0'), 10); 
+            openModalAnimated('orders-modal');
             window.renderOrdersList(); 
         };
 
         window.closeOrdersList = function() { 
-            const m = document.getElementById('orders-modal'); 
-            m.classList.add('opacity-0'); 
-            setTimeout(() => m.classList.add('hidden'), 300); 
+            closeModalAnimated('orders-modal');
         };
 
         window.openBackupModal = () => {
-            const m = document.getElementById('backup-modal');
-            m.classList.remove('hidden');
-            setTimeout(() => m.classList.remove('opacity-0'), 10);
+            openModalAnimated('backup-modal');
         };
 
         window.closeBackupModal = () => {
-            const m = document.getElementById('backup-modal');
-            m.classList.add('opacity-0');
-            setTimeout(() => m.classList.add('hidden'), 300);
+            closeModalAnimated('backup-modal');
         };
 
         window.openQRCodeModal = () => {
-            const m = document.getElementById('qrcode-modal');
             const img = document.getElementById('qrcode-img');
             const currentUrl = encodeURIComponent(window.location.href.split('#')[0]);
             img.src = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&margin=1&data=${currentUrl}`;
-            
-            m.classList.remove('hidden');
-            setTimeout(() => m.classList.remove('opacity-0'), 10);
+            openModalAnimated('qrcode-modal');
         };
 
         window.closeQRCodeModal = () => {
-            const m = document.getElementById('qrcode-modal');
-            m.classList.add('opacity-0');
-            setTimeout(() => m.classList.add('hidden'), 300);
+            closeModalAnimated('qrcode-modal');
         };
 
-        window.copyBarUrl = () => {
+        window.copyBarUrl = async () => {
             const url = window.location.href.split('#')[0];
-            const tempInput = document.createElement("input");
-            tempInput.value = url;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            document.execCommand("copy");
-            document.body.removeChild(tempInput);
-            window.showToast("✅ 網址已複製到剪貼簿！");
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(url);
+                    window.showToast("✅ 網址已複製到剪貼簿！");
+                    return;
+                }
+            } catch (e) {}
+
+            try {
+                const tempInput = document.createElement("textarea");
+                tempInput.value = url;
+                tempInput.setAttribute("readonly", "");
+                tempInput.style.position = "fixed";
+                tempInput.style.opacity = "0";
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                const ok = document.execCommand("copy");
+                document.body.removeChild(tempInput);
+                if (ok) {
+                    window.showToast("✅ 網址已複製到剪貼簿！");
+                } else {
+                    window.showToast("❌ 複製失敗，請手動複製網址");
+                }
+            } catch (e) {
+                window.showToast("❌ 複製失敗，請手動複製網址");
+            }
         };
 
         // ==========================================
         // 6. 雲端同步與備份還原
         // ==========================================
         window.initCloudSync = async () => {
+            if (isCloudConnecting) return;
+            isCloudConnecting = true;
+
             const iconBase = document.getElementById('cloud-icon-base');
             const indicator = document.getElementById('cloud-icon-indicator');
             
+            window.unsubscribes.forEach(unsub => {
+                try { unsub(); } catch (e) {}
+            });
+            window.unsubscribes = [];
+
             try {
                 await signInAnonymously(auth);
                 window.isCloudConnected = true;
@@ -913,55 +1058,68 @@
                 if (indicator) indicator.classList.remove('hidden');
 
                 window.unsubscribes.push(onSnapshot(collection(db, ...basePath, 'categories'), snap => {
-                    if(!snap.empty) {
+                    if (!snap.empty) {
                         const cloudCats = [];
-                        snap.forEach(doc => cloudCats.push(doc.data()));
-                        cloudCats.sort((a,b) => (a.order || 0) - (b.order || 0));
-                        window.categories = cloudCats;
-                        localStorage.setItem('binbar_categories_v1', JSON.stringify(window.categories));
-                        window.renderFilters();
-                        window.renderCategoryEditorList();
+                        snap.forEach(docSnap => cloudCats.push(docSnap.data()));
+                        cloudCats.sort((a, b) => (a.order || 0) - (b.order || 0));
+                        if (JSON.stringify(cloudCats) !== JSON.stringify(window.categories)) {
+                            window.categories = cloudCats;
+                            safeSetStorage('binbar_categories_v1', JSON.stringify(window.categories));
+                            window.renderFilters();
+                            window.renderCategoryEditorList();
+                        }
                     } else {
-                        window.categories.forEach(c => setDoc(doc(db, ...basePath, 'categories', c.id.toString()), c).catch(e=>console.warn(e)));
+                        window.categories.forEach(c => setDoc(doc(db, ...basePath, 'categories', c.id.toString()), c).catch(e => console.warn(e)));
                     }
                 }, err => console.warn("Sync error:", err)));
 
                 window.unsubscribes.push(onSnapshot(collection(db, ...basePath, 'drinks'), snap => {
-                    if(!snap.empty) {
+                    if (!snap.empty) {
                         const cloudDrinks = [];
-                        snap.forEach(doc => cloudDrinks.push(doc.data()));
-                        window.drinks = cloudDrinks;
-                        localStorage.setItem('binbar_data_v1', JSON.stringify(window.drinks));
-                        window.renderDrinks();
+                        snap.forEach(docSnap => cloudDrinks.push(docSnap.data()));
+                        const sortDrinks = (arr) => [...arr].sort((a, b) => (Number(b.id) - Number(a.id)) || String(b.id).localeCompare(String(a.id)));
+                        const sortedCloud = sortDrinks(cloudDrinks);
+                        const sortedLocal = sortDrinks(window.drinks);
+                        if (JSON.stringify(sortedCloud) !== JSON.stringify(sortedLocal)) {
+                            window.drinks = sortedCloud;
+                            safeSetStorage('binbar_data_v1', JSON.stringify(window.drinks));
+                            window.renderDrinks();
+                        }
                     } else {
-                        window.drinks.forEach(d => setDoc(doc(db, ...basePath, 'drinks', d.id.toString()), d).catch(e=>console.warn(e)));
+                        window.drinks.forEach(d => setDoc(doc(db, ...basePath, 'drinks', d.id.toString()), d).catch(e => console.warn(e)));
                     }
                 }, err => console.warn("Sync error:", err)));
 
                 window.unsubscribes.push(onSnapshot(collection(db, ...basePath, 'orders'), snap => {
                     const cloudOrders = [];
-                    snap.forEach(doc => cloudOrders.push(doc.data()));
+                    snap.forEach(docSnap => cloudOrders.push(docSnap.data()));
                     cloudOrders.sort((a, b) => a.ts - b.ts);
-                    window.orders = cloudOrders;
-                    localStorage.setItem('binbar_orders_v1', JSON.stringify(window.orders));
-                    window.renderOrdersList();
-                    window.updateOrderBadges();
+                    if (JSON.stringify(cloudOrders) !== JSON.stringify(window.orders)) {
+                        window.orders = cloudOrders;
+                        safeSetStorage('binbar_orders_v1', JSON.stringify(window.orders));
+                        window.renderOrdersList();
+                        window.updateOrderBadges();
+                    }
                 }, err => console.warn("Sync error:", err)));
 
                 window.unsubscribes.push(onSnapshot(doc(db, ...basePath, 'meta', 'info'), docSnap => {
                     if (docSnap.exists()) {
                         const data = docSnap.data();
-                        if (data.madeDrinks) {
+                        let madeChanged = false;
+                        if (Array.isArray(data.madeDrinks) && JSON.stringify(data.madeDrinks) !== JSON.stringify(window.madeDrinks)) {
                             window.madeDrinks = data.madeDrinks;
-                            localStorage.setItem('binbar_made_v1', JSON.stringify(window.madeDrinks));
+                            safeSetStorage('binbar_made_v1', JSON.stringify(window.madeDrinks));
+                            madeChanged = true;
                         }
-                        if (data.adminKey) {
+                        if (data.adminKey && data.adminKey !== window.bartenderPassword) {
                             window.bartenderPassword = data.adminKey;
-                            localStorage.setItem('binbar_pwd', window.bartenderPassword);
+                            safeSetStorage('binbar_pwd', window.bartenderPassword);
                         }
-                        window.renderDrinks();
+                        if (madeChanged) {
+                            window.renderDrinks();
+                        }
                     } else {
-                        setDoc(doc(db, ...basePath, 'meta', 'info'), { madeDrinks: window.madeDrinks, adminKey: window.bartenderPassword }).catch(e=>console.warn(e));
+                        setDoc(doc(db, ...basePath, 'meta', 'info'), { madeDrinks: window.madeDrinks, adminKey: window.bartenderPassword }).catch(e => console.warn(e));
                     }
                 }, err => console.warn("Sync error:", err)));
 
@@ -980,6 +1138,8 @@
                 } else {
                     window.showToast("雲端連線失敗，目前為單機模式", 4000);
                 }
+            } finally {
+                isCloudConnecting = false;
             }
         };
 
@@ -989,45 +1149,96 @@
                 categories: window.categories,
                 madeDrinks: window.madeDrinks
             };
-            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(backup));
+            const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
             const downloadAnchorNode = document.createElement('a');
-            downloadAnchorNode.setAttribute("href", dataStr);
+            downloadAnchorNode.href = url;
             const date = new Date().toISOString().split('T')[0];
-            downloadAnchorNode.setAttribute("download", `binbar_backup_${date}.json`);
+            downloadAnchorNode.download = `binbar_backup_${date}.json`;
             document.body.appendChild(downloadAnchorNode);
             downloadAnchorNode.click();
             downloadAnchorNode.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
             window.showToast("✅ 匯出成功！");
             window.closeBackupModal();
         };
 
         window.importData = async (event) => {
-            const file = event.target.files[0];
+            const inputEl = event.target;
+            const file = inputEl.files && inputEl.files[0];
             if (!file) return;
             const reader = new FileReader();
+            reader.onerror = () => {
+                window.customAlert("❌ 讀取檔案失敗！");
+                inputEl.value = '';
+            };
             reader.onload = async (e) => {
                 try {
                     const imported = JSON.parse(e.target.result);
-                    if (imported.drinks && Array.isArray(imported.drinks)) {
+                    if (imported && Array.isArray(imported.drinks)) {
                         const res = await window.customConfirm("⚠️ 警告：匯入將會完全覆蓋當前所有的酒單與分類！確定要繼續嗎？");
                         if (res) {
+                            const prevDrinkIds = new Set(window.drinks.map(d => String(d.id)));
+                            const prevCatIds = new Set(window.categories.map(c => String(c.id)));
+
                             window.drinks = imported.drinks;
-                            if (imported.categories) window.categories = imported.categories;
-                            if (imported.madeDrinks) window.madeDrinks = imported.madeDrinks;
-                            
+                            if (Array.isArray(imported.categories) && imported.categories.length > 0) {
+                                window.categories = imported.categories;
+                            }
+                            if (Array.isArray(imported.madeDrinks)) {
+                                window.madeDrinks = imported.madeDrinks;
+                            }
+
                             window.saveData();
                             window.saveCategories();
                             window.saveMadeDrinks();
                             
                             if (window.isCloudConnected) {
                                 window.showToast("正在覆寫雲端資料...");
-                                for(const d of window.drinks) await setDoc(doc(db, ...basePath, 'drinks', d.id.toString()), d);
-                                for(const c of window.categories) await setDoc(doc(db, ...basePath, 'categories', c.id.toString()), c);
-                                await setDoc(doc(db, ...basePath, 'meta', 'info'), { madeDrinks: window.madeDrinks });
+                                const newDrinkIds = new Set(window.drinks.map(d => String(d.id)));
+                                const newCatIds = new Set(window.categories.map(c => String(c.id)));
+                                const ops = [];
+
+                                for (const d of window.drinks) {
+                                    ops.push({ type: 'set', ref: doc(db, ...basePath, 'drinks', d.id.toString()), data: d });
+                                }
+                                for (const oldId of prevDrinkIds) {
+                                    if (!newDrinkIds.has(oldId)) {
+                                        ops.push({ type: 'delete', ref: doc(db, ...basePath, 'drinks', oldId) });
+                                    }
+                                }
+                                for (const c of window.categories) {
+                                    ops.push({ type: 'set', ref: doc(db, ...basePath, 'categories', c.id.toString()), data: c });
+                                }
+                                for (const oldCatId of prevCatIds) {
+                                    if (!newCatIds.has(oldCatId)) {
+                                        ops.push({ type: 'delete', ref: doc(db, ...basePath, 'categories', oldCatId) });
+                                    }
+                                }
+                                ops.push({
+                                    type: 'set',
+                                    ref: doc(db, ...basePath, 'meta', 'info'),
+                                    data: { madeDrinks: window.madeDrinks },
+                                    merge: true
+                                });
+
+                                const CHUNK_SIZE = 400;
+                                for (let i = 0; i < ops.length; i += CHUNK_SIZE) {
+                                    const batch = writeBatch(db);
+                                    const chunk = ops.slice(i, i + CHUNK_SIZE);
+                                    for (const op of chunk) {
+                                        if (op.type === 'delete') {
+                                            batch.delete(op.ref);
+                                        } else if (op.merge) {
+                                            batch.set(op.ref, op.data, { merge: true });
+                                        } else {
+                                            batch.set(op.ref, op.data);
+                                        }
+                                    }
+                                    await batch.commit();
+                                }
                             }
                             
-                            window.renderFilters();
-                            window.renderDrinks();
                             window.closeBackupModal();
                             window.showToast("✅ 匯入成功！");
                         }
@@ -1037,8 +1248,9 @@
                 } catch (err) {
                     console.error(err);
                     window.customAlert("❌ 讀取檔案失敗：" + err.message);
+                } finally {
+                    inputEl.value = '';
                 }
-                event.target.value = ''; 
             };
             reader.readAsText(file);
         };
@@ -1082,7 +1294,7 @@
             }
             
             window.bartenderPassword = newPwd;
-            localStorage.setItem('binbar_pwd', window.bartenderPassword);
+            safeSetStorage('binbar_pwd', window.bartenderPassword);
             
             if (window.isCloudConnected) {
                 setDoc(doc(db, ...basePath, 'meta', 'info'), { adminKey: window.bartenderPassword }, { merge: true }).catch(e => console.error(e));
@@ -1093,33 +1305,34 @@
         };
 
         window.saveData = function() {
-            try { 
-                localStorage.setItem('binbar_data_v1', JSON.stringify(window.drinks)); 
-                window.renderDrinks(); 
-            } catch(e) { 
-                if (e.name === 'QuotaExceededError' || e.name === 'NS_ERROR_DOM_QUOTA_REACHED') { 
-                    window.customAlert('⚠️ 儲存失敗：空間不足！請刪除部分圖片。'); 
-                } else { 
-                    console.error("Save error:", e); 
-                    window.customAlert('儲存發生錯誤。'); 
-                } 
+            const res = safeSetStorage('binbar_data_v1', JSON.stringify(window.drinks));
+            if (res.ok) {
+                window.renderDrinks();
+            } else {
+                const e = res.error;
+                if (e && (e.name === 'QuotaExceededError' || e.name === 'NS_ERROR_DOM_QUOTA_REACHED')) {
+                    window.customAlert('⚠️ 儲存失敗：空間不足！請刪除部分圖片。');
+                } else {
+                    console.error("Save error:", e);
+                    window.customAlert('儲存發生錯誤。');
+                }
             }
         };
 
         window.saveCategories = function() { 
-            localStorage.setItem('binbar_categories_v1', JSON.stringify(window.categories)); 
+            safeSetStorage('binbar_categories_v1', JSON.stringify(window.categories));
             window.renderFilters(); 
             window.renderCategoryEditorList(); 
         };
 
         window.saveOrders = function() { 
-            localStorage.setItem('binbar_orders_v1', JSON.stringify(window.orders)); 
+            safeSetStorage('binbar_orders_v1', JSON.stringify(window.orders));
             window.updateOrderBadges(); 
             window.renderOrdersList(); 
         };
 
         window.saveMadeDrinks = function() { 
-            localStorage.setItem('binbar_made_v1', JSON.stringify(window.madeDrinks)); 
+            safeSetStorage('binbar_made_v1', JSON.stringify(window.madeDrinks));
         };
 
         // ==========================================
@@ -1127,41 +1340,55 @@
         // ==========================================
         window.renderFilters = function() {
             const container = document.getElementById('filter-container');
-            if(!container) return;
-            
-            let html = '<button onclick="window.filterDrinks(\'all\')" class="filter-btn ' + 
-                (window.currentFilter === 'all' ? 'active bg-bar-gold text-bar-dark font-bold' : 'bg-bar-gray text-gray-400 border border-white/10') + 
-                ' px-4 py-2 rounded-lg hover:border-bar-gold transition-colors text-xs md:text-sm whitespace-nowrap">全部</button>';
-            
+            if (!container) return;
+            container.innerHTML = '';
+
+            const fragment = document.createDocumentFragment();
+            const createFilterBtn = (id, label) => {
+                const btn = document.createElement('button');
+                const isActive = window.currentFilter === id;
+                btn.className = 'filter-btn ' +
+                    (isActive ? 'active bg-bar-gold text-bar-dark font-bold' : 'bg-bar-gray text-gray-400 border border-white/10') +
+                    ' px-4 py-2 rounded-lg hover:border-bar-gold transition-colors text-xs md:text-sm whitespace-nowrap';
+                btn.textContent = label;
+                btn.addEventListener('click', () => window.filterDrinks(id));
+                return btn;
+            };
+
+            fragment.appendChild(createFilterBtn('all', '全部'));
             window.categories.forEach(cat => {
-                const activeClass = window.currentFilter === cat.id ? 'bg-bar-gold text-bar-dark font-bold' : 'bg-bar-gray text-gray-400 border border-white/10';
-                html += '<button onclick="window.filterDrinks(\'' + cat.id + '\')" class="filter-btn ' + activeClass + ' px-4 py-2 rounded-lg hover:border-bar-gold transition-colors text-xs md:text-sm whitespace-nowrap">' + cat.name + '</button>';
+                fragment.appendChild(createFilterBtn(cat.id, cat.name));
             });
-            container.innerHTML = html;
+            container.appendChild(fragment);
         };
 
         window.renderDrinks = function() {
             const grid = document.getElementById('drinks-grid');
-            if(!grid) return;
+            if (!grid) return;
             grid.innerHTML = '';
             
-            let filtered = window.currentFilter === 'all' ? window.drinks : window.drinks.filter(d => d.category === window.currentFilter);
+            let filtered = window.currentFilter === 'all'
+                ? [...window.drinks]
+                : window.drinks.filter(d => d.category === window.currentFilter);
             
             // 客人只能看到有開放 (available !== false) 的酒單
             if (window.currentUser.role !== 'bartender') {
                 filtered = filtered.filter(d => d.available !== false);
             }
             
-            filtered.sort((a, b) => b.id - a.id);
+            filtered.sort((a, b) => (Number(b.id) - Number(a.id)) || String(b.id).localeCompare(String(a.id)));
             
             if (filtered.length === 0) { 
                 grid.innerHTML = '<div class="col-span-full text-center text-gray-500 py-10 flex flex-col items-center"><i class="fas fa-glass-whiskey text-4xl mb-3 opacity-30"></i><p>這裡目前空空如也，快去點幾杯來喝吧！</p></div>'; 
                 return; 
             }
+
+            const madeSet = new Set(window.madeDrinks.map(String));
+            const fragment = document.createDocumentFragment();
             
             filtered.forEach((drink, index) => {
                 const card = document.createElement('div');
-                const isMade = window.madeDrinks.some(id => id == drink.id);
+                const isMade = madeSet.has(String(drink.id));
                 const isAvailable = drink.available !== false;
                 
                 let cardClass = 'drink-card rounded-2xl cursor-pointer animate-pop overflow-hidden flex flex-col h-full relative group transition-all duration-300 ';
@@ -1180,11 +1407,11 @@
                 card.style.animationDelay = `${Math.min(index * 50, 500)}ms`;
                 card.onclick = () => window.openMenuDetail(drink.id);
                 
-                let badgeClass = drink.type === 'Shake' ? 'tag-shake' : (['Stir', 'Build'].includes(drink.type) ? 'tag-stir' : 'tag-simple');
+                const badgeClass = drink.type === 'Shake' ? 'tag-shake' : (['Stir', 'Build'].includes(drink.type) ? 'tag-stir' : 'tag-simple');
                 
                 let tagsArr = [];
                 if (Array.isArray(drink.tags)) {
-                    tagsArr = drink.tags.filter(t => t && t.trim() !== '');
+                    tagsArr = drink.tags.filter(t => t && String(t).trim() !== '');
                 } else if (typeof drink.tags === 'string') {
                     tagsArr = drink.tags.split(',').map(t => t.trim()).filter(Boolean);
                 }
@@ -1193,24 +1420,29 @@
                 if (tagsArr.length > 0) {
                     tagsHtml = '<div class="flex flex-wrap gap-2 mb-3">' +
                         tagsArr.map(tag => {
-                            let cleanTag = tag.startsWith('#') ? tag.substring(1) : tag;
-                            return `<span class="text-[0.7rem] text-amber-300 bg-amber-500/20 px-2.5 py-1 rounded-md border border-amber-500/30 shadow-sm font-medium tracking-wide">#${cleanTag}</span>`;
+                            const strTag = String(tag).trim();
+                            const cleanTag = strTag.startsWith('#') ? strTag.substring(1) : strTag;
+                            return `<span class="text-[0.7rem] text-amber-300 bg-amber-500/20 px-2.5 py-1 rounded-md border border-amber-500/30 shadow-sm font-medium tracking-wide">#${escapeHtml(cleanTag)}</span>`;
                         }).join('') +
                     '</div>';
                 }
                 
-                const safeDrinkName = drink.name.replace(/'/g, "&#39;");
-                const safeIcon = drink.icon || 'fa-cocktail';
-                const safeColor = drink.color || 'text-bar-gold';
-                const safeEngName = drink.engName || window.getBaseEnglish(drink.base);
+                const safeDrinkName = escapeHtml(drink.name);
+                const safeType = escapeHtml(drink.type || '');
+                const safeIcon = escapeHtml(drink.icon || 'fa-cocktail');
+                const safeColor = escapeHtml(drink.color || 'text-bar-gold');
+                const safeEngName = escapeHtml(drink.engName || window.getBaseEnglish(drink.base));
+                const safeImgSrc = (typeof drink.image === 'string' && (drink.image.startsWith('data:image/') || sanitizeUrl(drink.image)))
+                    ? escapeHtml(drink.image)
+                    : '';
                 
-                let imageHtml = drink.image 
-                    ? `<div class="mt-auto w-full pt-2"><img src="${drink.image}" class="w-full h-[220px] object-cover border border-white/10 shadow-sm rounded-xl" alt="${safeDrinkName}"></div>` 
+                const imageHtml = safeImgSrc 
+                    ? `<div class="mt-auto w-full pt-2"><img src="${safeImgSrc}" loading="lazy" decoding="async" class="w-full h-[220px] object-cover border border-white/10 shadow-sm rounded-xl" alt="${safeDrinkName}"></div>` 
                     : '<div class="mt-auto"></div>';
 
-                let checkIcon = isMade ? '<i class="fas fa-check-circle text-bar-gold text-sm drop-shadow-md" title="已調製"></i>' : '';
+                const checkIcon = isMade ? '<i class="fas fa-check-circle text-bar-gold text-sm drop-shadow-md" title="已調製"></i>' : '';
 
-                let unavailableBadge = (!isAvailable && window.currentUser.role === 'bartender') 
+                const unavailableBadge = (!isAvailable && window.currentUser.role === 'bartender') 
                     ? '<div class="absolute inset-0 z-40 flex items-center justify-center pointer-events-none"><span class="bg-red-600 text-white font-bold px-5 py-2 rounded-lg shadow-2xl transform -rotate-12 border border-white/20 text-lg tracking-widest">已停售</span></div>' 
                     : '';
 
@@ -1219,20 +1451,31 @@
                     '<div class="p-5 flex-1 flex flex-col relative h-full">' +
                         '<div class="flex justify-between items-start mb-2 gap-2">' +
                             '<h3 class="text-xl font-bold text-white flex flex-wrap items-center gap-2 flex-1 leading-tight">' +
-                                drink.name + ' ' + checkIcon +
-                                `<span class="tag-pill ${badgeClass} shadow-sm text-[0.65rem] px-2 py-0.5 whitespace-nowrap">${drink.type}</span>` +
+                                safeDrinkName + ' ' + checkIcon +
+                                `<span class="tag-pill ${badgeClass} shadow-sm text-[0.65rem] px-2 py-0.5 whitespace-nowrap">${safeType}</span>` +
                             '</h3>' +
                             `<i class="fas ${safeIcon} ${safeColor} text-2xl opacity-90 drop-shadow-md flex-shrink-0 mt-0.5"></i>` +
                         '</div>' +
                         `<p class="text-xs text-bar-gold uppercase tracking-wider mb-3 truncate">${safeEngName}</p>` +
                         tagsHtml +
                         imageHtml +
-                        `<button onclick="event.stopPropagation(); window.placeOrder(${drink.id}, '${safeDrinkName}')" class="absolute bottom-7 right-7 w-12 h-12 bg-black/70 hover:bg-accent-blue text-white rounded-full flex items-center justify-center backdrop-blur-md transition-all shadow-[0_4px_15px_rgba(0,0,0,0.8)] z-20 active:scale-95 border border-white/20" title="點這杯">` +
+                        '<button class="card-order-btn absolute bottom-7 right-7 w-12 h-12 bg-black/70 hover:bg-accent-blue text-white rounded-full flex items-center justify-center backdrop-blur-md transition-all shadow-[0_4px_15px_rgba(0,0,0,0.8)] z-20 active:scale-95 border border-white/20" title="點這杯">' +
                             '<i class="fas fa-plus text-lg"></i>' +
                         '</button>' +
                     '</div>';
-                grid.appendChild(card);
+
+                const orderBtn = card.querySelector('.card-order-btn');
+                if (orderBtn) {
+                    orderBtn.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        window.placeOrder(drink.id, drink.name);
+                    });
+                }
+
+                fragment.appendChild(card);
             });
+
+            grid.appendChild(fragment);
         };
 
         window.filterDrinks = function(cat) { 
@@ -1244,9 +1487,10 @@
         window.renderOrdersList = function() {
             const container = document.getElementById('orders-list-container');
             const emptyState = document.getElementById('orders-empty-state');
+            if (!container || !emptyState) return;
             container.innerHTML = '';
             
-            if(window.orders.length === 0) {
+            if (window.orders.length === 0) {
                 emptyState.classList.remove('hidden'); 
                 emptyState.classList.add('flex');
             } else {
@@ -1263,6 +1507,7 @@
                     if (o.userName) grouped[o.drinkId].users.push(o.userName);
                 });
 
+                const fragment = document.createDocumentFragment();
                 Object.values(grouped).forEach(group => {
                     const item = document.createElement('div');
                     item.className = 'flex justify-between items-center bg-white/5 p-3 rounded-lg border border-white/5 hover:bg-white/10 cursor-pointer group transition-all mb-2';
@@ -1277,34 +1522,51 @@
                             </div>
                             <div>
                                 <h4 class="text-white font-bold flex items-center gap-2">
-                                    ${group.drinkName} 
+                                    ${escapeHtml(group.drinkName)} 
                                 </h4>
-                                <p class="text-[0.7rem] text-bar-gold mt-0.5 truncate max-w-[180px]">點單者: ${usersStr}</p>
+                                <p class="text-[0.7rem] text-bar-gold mt-0.5 truncate max-w-[180px]">點單者: ${escapeHtml(usersStr)}</p>
                             </div>
                         </div>
                         <div class="w-8 h-8 rounded-full border border-gray-600 flex items-center justify-center group-hover:bg-green-500/20 group-hover:border-green-500 transition-all text-gray-500 group-hover:text-green-500">
                             <i class="fas fa-chevron-right"></i>
                         </div>
                     `;
-                    container.appendChild(item);
+                    fragment.appendChild(item);
                 });
+                container.appendChild(fragment);
             }
         };
 
         window.updateOrderBadges = function() { 
             const count = window.orders.length; 
+            const shouldBounce = count > 0 && count > lastOrderCount;
+            lastOrderCount = count;
+
             const mainBadge = document.getElementById('order-count-badge-main'); 
             const menuBadge = document.getElementById('order-count-badge-menu'); 
             [mainBadge, menuBadge].forEach(b => { 
-                if (b) {
-                    b.textContent = count; 
-                    if(count > 0) { 
-                        b.classList.remove('hidden'); 
+                if (!b) return;
+                b.textContent = count; 
+                if (count > 0) { 
+                    b.classList.remove('hidden'); 
+                    if (shouldBounce) {
+                        const existingTimer = badgeBounceTimers.get(b);
+                        if (existingTimer) clearTimeout(existingTimer);
                         b.classList.add('animate-bounce'); 
-                        setTimeout(()=>b.classList.remove('animate-bounce'), 1000); 
-                    } else { 
-                        b.classList.add('hidden'); 
+                        const timer = setTimeout(() => {
+                            b.classList.remove('animate-bounce');
+                            badgeBounceTimers.delete(b);
+                        }, 1000);
+                        badgeBounceTimers.set(b, timer);
                     }
+                } else { 
+                    const existingTimer = badgeBounceTimers.get(b);
+                    if (existingTimer) {
+                        clearTimeout(existingTimer);
+                        badgeBounceTimers.delete(b);
+                    }
+                    b.classList.remove('animate-bounce');
+                    b.classList.add('hidden'); 
                 }
             }); 
         };
@@ -1314,7 +1576,7 @@
         // ==========================================
         window.placeOrder = function(drinkId, drinkName) {
             const order = {
-                orderId: Date.now() + Math.floor(Math.random() * 1000), 
+                orderId: Date.now() * 1000 + Math.floor(Math.random() * 1000), 
                 drinkId: drinkId,
                 drinkName: drinkName,
                 userName: window.currentUser.name, 
@@ -1332,27 +1594,37 @@
         };
 
         window.placeOrderFromModal = function() { 
-            if(!window.currentViewingId) return; 
-            const drink = window.drinks.find(d => d.id === window.currentViewingId); 
-            if(drink) { 
+            if (!window.currentViewingId) return; 
+            const drink = window.drinks.find(d => String(d.id) === String(window.currentViewingId)); 
+            if (drink) { 
                 window.placeOrder(drink.id, drink.name); 
                 window.closeViewModal(); 
             } 
         };
         
         window.finishGroupOrder = function(drinkId) {
-            const orderIndex = window.orders.findIndex(o => o.drinkId == drinkId);
+            let oldestIdx = -1;
+            let oldestTs = Infinity;
+            for (let i = 0; i < window.orders.length; i++) {
+                if (String(window.orders[i].drinkId) === String(drinkId)) {
+                    const ts = Number(window.orders[i].ts) || 0;
+                    if (oldestIdx === -1 || ts < oldestTs) {
+                        oldestIdx = i;
+                        oldestTs = ts;
+                    }
+                }
+            }
             
-            if (orderIndex !== -1) {
-                const orderToRemove = window.orders[orderIndex];
-                window.orders.splice(orderIndex, 1);
+            if (oldestIdx !== -1) {
+                const orderToRemove = window.orders[oldestIdx];
+                window.orders.splice(oldestIdx, 1);
                 window.saveOrders();
 
-                if (window.isCloudConnected) {
+                if (window.isCloudConnected && orderToRemove && orderToRemove.orderId) {
                     deleteDoc(doc(db, ...basePath, 'orders', orderToRemove.orderId.toString())).catch(e => console.error(e));
                 }
                 
-                if (!window.madeDrinks.some(id => id == drinkId)) {
+                if (!window.madeDrinks.some(id => String(id) === String(drinkId))) {
                     window.madeDrinks.push(drinkId);
                     window.saveMadeDrinks();
                     if (window.isCloudConnected) {
@@ -1361,14 +1633,13 @@
                     window.renderDrinks(); 
                 }
                 
-                const remaining = window.orders.filter(o => o.drinkId == drinkId).length;
+                const remaining = window.orders.filter(o => String(o.drinkId) === String(drinkId)).length;
                 if (remaining === 0) {
                     window.showToast('已全數出單！');
                     window.closeViewModal(); 
                 } else {
                     window.showToast(`出單成功！剩餘 ${remaining} 杯`);
-                    const btn = document.querySelector('#btn-finish-order');
-                    if (btn) btn.innerHTML = `<i class="fas fa-check-circle"></i> 製作完成 (剩 ${remaining})`;
+                    window.openGroupOrderCheck(drinkId);
                 }
             } else {
                 window.closeViewModal();
@@ -1376,31 +1647,33 @@
         };
 
         window.cancelGroupOrder = function(drinkId) {
-            let idx = -1;
-            for (let i = window.orders.length - 1; i >= 0; i--) {
-                if (window.orders[i].drinkId == drinkId) {
-                    idx = i;
-                    break;
+            let newestIdx = -1;
+            let newestTs = -Infinity;
+            for (let i = 0; i < window.orders.length; i++) {
+                if (String(window.orders[i].drinkId) === String(drinkId)) {
+                    const ts = Number(window.orders[i].ts) || 0;
+                    if (newestIdx === -1 || ts >= newestTs) {
+                        newestIdx = i;
+                        newestTs = ts;
+                    }
                 }
             }
             
-            if (idx !== -1) {
-                const orderToRemove = window.orders[idx];
-                window.orders.splice(idx, 1);
+            if (newestIdx !== -1) {
+                const orderToRemove = window.orders[newestIdx];
+                window.orders.splice(newestIdx, 1);
                 window.saveOrders();
 
                 if (window.isCloudConnected && orderToRemove && orderToRemove.orderId) {
                     deleteDoc(doc(db, ...basePath, 'orders', orderToRemove.orderId.toString())).catch(e => console.error(e));
                 }
                 
-                const remaining = window.orders.filter(o => o.drinkId == drinkId).length;
+                const remaining = window.orders.filter(o => String(o.drinkId) === String(drinkId)).length;
                 if (remaining === 0) {
                     window.showToast('已取消該點單！');
                     window.closeViewModal(); 
                 } else {
                     window.showToast(`已取消一杯！剩餘 ${remaining} 杯`);
-                    const btn = document.querySelector('#btn-finish-order');
-                    if (btn) btn.innerHTML = `<i class="fas fa-check-circle"></i> 製作完成 (剩 ${remaining})`;
                     window.openGroupOrderCheck(drinkId); 
                 }
             } else {
@@ -1409,7 +1682,7 @@
         };
 
         window.editOrderUser = async function(orderId, drinkId) {
-            const orderIndex = window.orders.findIndex(o => o.orderId == orderId);
+            const orderIndex = window.orders.findIndex(o => String(o.orderId) === String(orderId));
             if (orderIndex === -1) return;
             
             const currentName = window.orders[orderIndex].userName || '';
@@ -1424,7 +1697,6 @@
                     setDoc(doc(db, ...basePath, 'orders', orderToUpdate.orderId.toString()), orderToUpdate).catch(e => console.error("Cloud Write Error:", e));
                 }
                 
-                window.renderOrdersList();
                 window.openGroupOrderCheck(drinkId); 
                 window.showToast('稱號修改成功！');
             }
@@ -1438,8 +1710,6 @@
             const ordersToDelete = [...window.orders];
             window.orders = [];
             window.saveOrders();
-            window.renderOrdersList();
-            window.updateOrderBadges();
             
             if (window.isCloudConnected) {
                 ordersToDelete.forEach(o => {
@@ -1453,7 +1723,7 @@
         };
 
         window.toggleAvailability = function(id) {
-            const idx = window.drinks.findIndex(d => d.id === id);
+            const idx = window.drinks.findIndex(d => String(d.id) === String(id));
             if (idx !== -1) {
                 const currentStatus = window.drinks[idx].available !== false;
                 window.drinks[idx].available = !currentStatus;
@@ -1461,7 +1731,6 @@
                 if (window.isCloudConnected) {
                     setDoc(doc(db, ...basePath, 'drinks', id.toString()), window.drinks[idx], { merge: true }).catch(e => console.error(e));
                 }
-                window.renderDrinks();
                 window.openMenuDetail(id);
                 window.showToast(window.drinks[idx].available !== false ? '✅ 已重新上架！' : '🚫 已停售！');
             }
@@ -1469,8 +1738,8 @@
 
         window.openMenuDetail = function(id) { 
             window.currentViewingId = id; 
-            const drink = window.drinks.find(d => d.id === id); 
-            if(!drink) return; 
+            const drink = window.drinks.find(d => String(d.id) === String(id)); 
+            if (!drink) return; 
             window.updateModalContent(drink); 
             
             const orderMgmt = document.getElementById('view-order-management');
@@ -1486,34 +1755,38 @@
                 footer.innerHTML = 
                     '<div class="flex justify-between gap-3 items-center w-full">' +
                         '<div class="flex gap-2">' +
-                            `<button onclick="window.confirmDelete()" class="px-3 py-2 rounded-lg border border-red-500/50 text-red-400 hover:bg-red-500/10 text-sm font-bold transition-colors" title="刪除此酒譜"><i class="fas fa-trash-alt"></i></button>` +
-                            `<button onclick="window.editCurrentDrink()" class="px-3 py-2 rounded-lg border border-white/10 text-gray-300 hover:bg-white/10 text-sm font-bold transition-colors" title="編輯酒譜"><i class="fas fa-pen"></i></button>` +
-                            `<button onclick="window.toggleAvailability(${drink.id})" class="px-3 py-2 rounded-lg border ${toggleClass} text-sm font-bold transition-colors" title="切換上架/下架狀態"><i class="fas ${toggleIcon}"></i></button>` +
+                            '<button id="btn-delete-drink" class="px-3 py-2 rounded-lg border border-red-500/50 text-red-400 hover:bg-red-500/10 text-sm font-bold transition-colors" title="刪除此酒譜"><i class="fas fa-trash-alt"></i></button>' +
+                            '<button id="btn-edit-drink" class="px-3 py-2 rounded-lg border border-white/10 text-gray-300 hover:bg-white/10 text-sm font-bold transition-colors" title="編輯酒譜"><i class="fas fa-pen"></i></button>' +
+                            `<button id="btn-toggle-avail" class="px-3 py-2 rounded-lg border ${toggleClass} text-sm font-bold transition-colors" title="切換上架/下架狀態"><i class="fas ${toggleIcon}"></i></button>` +
                         '</div>' +
-                        `<button onclick="window.placeOrderFromModal()" class="flex-1 ml-2 px-4 py-2 rounded-lg bg-accent-blue text-white font-bold hover:bg-blue-400 shadow-lg transition-colors flex items-center justify-center gap-2"><i class="fas fa-plus-circle"></i> 我要點這杯</button>` +
+                        '<button id="btn-modal-order" class="flex-1 ml-2 px-4 py-2 rounded-lg bg-accent-blue text-white font-bold hover:bg-blue-400 shadow-lg transition-colors flex items-center justify-center gap-2"><i class="fas fa-plus-circle"></i> 我要點這杯</button>' +
                     '</div>'; 
+
+                footer.querySelector('#btn-delete-drink').onclick = () => window.confirmDelete();
+                footer.querySelector('#btn-edit-drink').onclick = () => window.editCurrentDrink();
+                footer.querySelector('#btn-toggle-avail').onclick = () => window.toggleAvailability(drink.id);
+                footer.querySelector('#btn-modal-order').onclick = () => window.placeOrderFromModal();
             } else {
-                footer.innerHTML = '<button onclick="window.placeOrderFromModal()" class="w-full px-4 py-3 rounded-lg bg-accent-blue text-white font-bold hover:bg-blue-400 shadow-lg transition-colors flex items-center justify-center gap-2 text-lg"><i class="fas fa-plus-circle"></i> 我要點這杯</button>';
+                footer.innerHTML = '<button id="btn-modal-order" class="w-full px-4 py-3 rounded-lg bg-accent-blue text-white font-bold hover:bg-blue-400 shadow-lg transition-colors flex items-center justify-center gap-2 text-lg"><i class="fas fa-plus-circle"></i> 我要點這杯</button>';
+                footer.querySelector('#btn-modal-order').onclick = () => window.placeOrderFromModal();
             }
 
-            const m = document.getElementById('view-modal'); 
-            m.classList.remove('hidden'); 
-            setTimeout(() => m.classList.remove('opacity-0'), 10); 
+            openModalAnimated('view-modal');
         };
         
         window.openGroupOrderCheck = async function(drinkId) {
-             const drink = window.drinks.find(d => d.id == drinkId); 
+             const drink = window.drinks.find(d => String(d.id) === String(drinkId)); 
              if (!drink) {
                  if (window.currentUser.role === 'bartender') {
                      const res = await window.customConfirm("原始酒譜已刪除，是否清除此類訂單？");
-                     if(res) {
-                         const ordersToRemove = window.orders.filter(o => o.drinkId == drinkId);
+                     if (res) {
+                         const ordersToRemove = window.orders.filter(o => String(o.drinkId) === String(drinkId));
                          ordersToRemove.forEach(o => {
-                             if(window.isCloudConnected) {
-                                 deleteDoc(doc(db, ...basePath, 'orders', o.orderId.toString())).catch(e=>console.warn(e));
+                             if (window.isCloudConnected && o.orderId) {
+                                 deleteDoc(doc(db, ...basePath, 'orders', o.orderId.toString())).catch(e => console.warn(e));
                              }
                          });
-                         window.orders = window.orders.filter(o => o.drinkId != drinkId);
+                         window.orders = window.orders.filter(o => String(o.drinkId) !== String(drinkId));
                          window.saveOrders();
                      }
                  } else {
@@ -1524,22 +1797,29 @@
  
              window.updateModalContent(drink);
  
-             const specificOrders = window.orders.filter(o => o.drinkId == drinkId).sort((a,b) => a.ts - b.ts);
+             const specificOrders = window.orders.filter(o => String(o.drinkId) === String(drinkId)).sort((a, b) => a.ts - b.ts);
              const remaining = specificOrders.length;
              const footer = document.getElementById('view-modal-footer');
              const orderMgmt = document.getElementById('view-order-management');
              
              if (window.currentUser.role === 'bartender') {
                  if (orderMgmt && remaining > 0) {
-                     const orderListHtml = specificOrders.map(o => {
-                         const userName = o.userName || '匿名';
+                     const orderListHtml = specificOrders.map((o, idx) => {
+                         const userName = escapeHtml(o.userName || '匿名');
+                         const displayTime = escapeHtml(o.displayTime || '');
                          return `<div class="flex justify-between items-center bg-black/30 p-3 rounded border border-white/5">
-                                     <span class="text-sm text-gray-200 font-bold">${userName} <span class="text-xs text-gray-500 ml-2 font-normal">${o.displayTime}</span></span>
-                                     <button onclick="window.editOrderUser(${o.orderId}, ${drinkId})" class="text-accent-blue hover:text-blue-300 hover:bg-white/10 px-3 py-1.5 bg-white/5 rounded shadow-sm text-xs transition-colors flex items-center gap-1"><i class="fas fa-pen"></i> 修改</button>
+                                     <span class="text-sm text-gray-200 font-bold">${userName} <span class="text-xs text-gray-500 ml-2 font-normal">${displayTime}</span></span>
+                                     <button data-order-idx="${idx}" class="edit-order-user-btn text-accent-blue hover:text-blue-300 hover:bg-white/10 px-3 py-1.5 bg-white/5 rounded shadow-sm text-xs transition-colors flex items-center gap-1"><i class="fas fa-pen"></i> 修改</button>
                                  </div>`;
                      }).join('');
                      
                      orderMgmt.innerHTML = `<h4 class="text-bar-gold text-sm font-bold uppercase tracking-wider mb-3 flex items-center gap-2"><i class="fas fa-users"></i> 點單名單管理</h4><div class="space-y-2">${orderListHtml}</div>`;
+                     orderMgmt.querySelectorAll('.edit-order-user-btn').forEach(btn => {
+                         btn.addEventListener('click', () => {
+                             const o = specificOrders[Number(btn.dataset.orderIdx)];
+                             if (o) window.editOrderUser(o.orderId, drinkId);
+                         });
+                     });
                      orderMgmt.classList.remove('hidden');
                  } else if (orderMgmt) {
                      orderMgmt.classList.add('hidden');
@@ -1547,9 +1827,11 @@
 
                  footer.innerHTML = 
                      `<div class="flex gap-3 w-full">
-                         <button onclick="window.cancelGroupOrder('${drinkId}')" class="w-1/3 px-2 py-3 rounded-lg border border-red-500/50 text-red-400 font-bold hover:bg-red-500/10 transition-colors flex items-center justify-center gap-1 text-sm"><i class="fas fa-undo"></i> 取消最新</button>
-                         <button id="btn-finish-order" onclick="window.finishGroupOrder('${drinkId}')" class="w-2/3 px-4 py-3 rounded-lg bg-green-600 text-white font-bold hover:bg-green-500 shadow-lg transition-colors flex items-center justify-center gap-2 text-lg animate-pulse"><i class="fas fa-check-circle"></i> 製作完成 (剩 ${remaining})</button>
+                         <button id="btn-cancel-order" class="w-1/3 px-2 py-3 rounded-lg border border-red-500/50 text-red-400 font-bold hover:bg-red-500/10 transition-colors flex items-center justify-center gap-1 text-sm"><i class="fas fa-undo"></i> 取消最新</button>
+                         <button id="btn-finish-order" class="w-2/3 px-4 py-3 rounded-lg bg-green-600 text-white font-bold hover:bg-green-500 shadow-lg transition-colors flex items-center justify-center gap-2 text-lg animate-pulse"><i class="fas fa-check-circle"></i> 製作完成 (剩 ${remaining})</button>
                      </div>`;
+                 footer.querySelector('#btn-cancel-order').onclick = () => window.cancelGroupOrder(drinkId);
+                 footer.querySelector('#btn-finish-order').onclick = () => window.finishGroupOrder(drinkId);
              } else {
                  if (orderMgmt) orderMgmt.classList.add('hidden');
                  
@@ -1557,32 +1839,30 @@
              }
  
              window.closeOrdersList(); 
-             const m = document.getElementById('view-modal');
-             m.classList.remove('hidden'); 
-             setTimeout(() => m.classList.remove('opacity-0'), 10);
+             openModalAnimated('view-modal');
         };
 
         window.updateModalContent = function(drink) { 
-            document.getElementById('view-title').textContent = drink.name; 
+            document.getElementById('view-title').textContent = drink.name || ''; 
             document.getElementById('view-badge').textContent = window.getBaseEnglish(drink.base); 
             const header = document.getElementById('view-header'); 
-            if (drink.image) { 
-                header.style.backgroundImage = `url('${drink.image}')`; 
+            const validImg = typeof drink.image === 'string' && (drink.image.startsWith('data:image/') || sanitizeUrl(drink.image));
+            if (validImg) { 
+                const safeCssUrl = drink.image.replace(/["'\\]/g, '\\$&');
+                header.style.backgroundImage = `url('${safeCssUrl}')`; 
                 header.classList.remove('bg-gray-800'); 
             } else { 
                 header.style.backgroundImage = 'none'; 
                 header.classList.add('bg-gray-800'); 
             } 
-            const ingredientsHtml = (drink.ingredients || []).map(ing => `<li class="flex justify-between border-b border-white/5 pb-1"><span>${ing}</span><i class="fas fa-check text-bar-gold/50 text-xs"></i></li>`).join('');
+            const ingredientsHtml = (drink.ingredients || []).map(ing => `<li class="flex justify-between border-b border-white/5 pb-1"><span>${escapeHtml(ing)}</span><i class="fas fa-check text-bar-gold/50 text-xs"></i></li>`).join('');
             document.getElementById('view-ingredients').innerHTML = ingredientsHtml;
             document.getElementById('view-method').textContent = drink.method || ''; 
             document.getElementById('view-highlight').textContent = drink.highlight || ''; 
         };
         
         window.closeViewModal = function() { 
-            const m = document.getElementById('view-modal'); 
-            m.classList.add('opacity-0'); 
-            setTimeout(() => m.classList.add('hidden'), 300); 
+            closeModalAnimated('view-modal');
         };
 
         // ==========================================
@@ -1615,18 +1895,33 @@
             }
         };
 
-        window.handleAiImageUpload = function(input) {
-            if (input.files && input.files[0]) {
-                const file = input.files[0];
-                const reader = new FileReader();
-                reader.onload = e => {
-                    const dataUrl = e.target.result;
-                    window.tempAiImageBase64 = dataUrl.split(',')[1];
-                    window.tempAiImageMime = file.type || 'image/jpeg';
-                    document.getElementById('ai-img-label').textContent = `已附加：${file.name.substring(0, 12)}...`;
-                    document.getElementById('ai-clear-img-btn').classList.remove('hidden');
-                };
-                reader.readAsDataURL(file);
+        window.handleAiImageUpload = async function(input) {
+            if (!input.files || !input.files[0]) return;
+            const file = input.files[0];
+            try {
+                let dataUrl;
+                let mime = file.type || 'image/jpeg';
+                if (file.size > 1024 * 1024) {
+                    const result = await compressImageToDataUrl(file, 1600, 0.85);
+                    dataUrl = result.dataUrl;
+                    if (result.compressed) mime = 'image/jpeg';
+                } else {
+                    dataUrl = await new Promise((resolve, reject) => {
+                        const reader = new FileReader();
+                        reader.onerror = () => reject(new Error('讀取截圖失敗'));
+                        reader.onload = e => resolve(e.target.result);
+                        reader.readAsDataURL(file);
+                    });
+                }
+                window.tempAiImageBase64 = dataUrl.split(',')[1];
+                window.tempAiImageMime = mime;
+                const displayName = file.name.length > 12 ? `${file.name.substring(0, 12)}...` : file.name;
+                document.getElementById('ai-img-label').textContent = `已附加：${displayName}`;
+                document.getElementById('ai-clear-img-btn').classList.remove('hidden');
+            } catch (err) {
+                console.error(err);
+                window.customAlert('讀取截圖失敗，請確認檔案格式。');
+                input.value = '';
             }
         };
 
@@ -1641,41 +1936,45 @@
             if (clearBtn) clearBtn.classList.add('hidden');
         };
 
+        async function fetchWithTimeout(targetUrl, options = {}, timeoutMs = 4000) {
+            const controller = new AbortController();
+            const timerId = setTimeout(() => controller.abort(), timeoutMs);
+            try {
+                return await fetch(targetUrl, { ...options, signal: controller.signal });
+            } finally {
+                clearTimeout(timerId);
+            }
+        }
+
         // 輔助函式：擷取公開社群連結資訊 (YouTube oEmbed / Jina Reader)
         async function fetchSocialUrlContext(url) {
-            let contextParts = [];
-            try {
-                // 1. 針對 YouTube / 支援 oEmbed 的網址抓取標題與作者
-                if (url.includes('youtube.com') || url.includes('youtu.be') || url.includes('instagram.com') || url.includes('facebook.com')) {
-                    const oembedRes = await Promise.race([
-                        fetch(`https://noembed.com/embed?url=${encodeURIComponent(url)}`),
-                        new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 3500))
-                    ]);
-                    if (oembedRes && oembedRes.ok) {
-                        const oembedData = await oembedRes.json();
-                        if (oembedData.title) contextParts.push(`標題: ${oembedData.title}`);
-                        if (oembedData.author_name) contextParts.push(`創作者: ${oembedData.author_name}`);
-                    }
-                }
-            } catch (e) {}
+            const isSocial = url.includes('youtube.com') || url.includes('youtu.be') || url.includes('instagram.com') || url.includes('facebook.com');
 
-            try {
-                // 2. 透過 Jina Reader 嘗試抓取公開網頁/貼文描述文字
-                const readerRes = await Promise.race([
-                    fetch(`https://r.jina.ai/${url}`, {
-                        headers: { 'Accept': 'text/plain', 'X-Return-Format': 'text' }
-                    }),
-                    new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 4500))
-                ]);
-                if (readerRes && readerRes.ok) {
-                    const text = await readerRes.text();
-                    if (text && text.length > 20) {
-                        contextParts.push(`網頁擷取內容摘要:\n${text.substring(0, 3500)}`);
-                    }
-                }
-            } catch (e) {}
+            const oembedTask = isSocial
+                ? fetchWithTimeout(`https://noembed.com/embed?url=${encodeURIComponent(url)}`, {}, 3500)
+                    .then(async res => {
+                        if (!res || !res.ok) return '';
+                        const oembedData = await res.json();
+                        const parts = [];
+                        if (oembedData.title) parts.push(`標題: ${oembedData.title}`);
+                        if (oembedData.author_name) parts.push(`創作者: ${oembedData.author_name}`);
+                        return parts.join('\n');
+                    })
+                : Promise.resolve('');
 
-            return contextParts.join('\n\n');
+            const readerTask = fetchWithTimeout(`https://r.jina.ai/${url}`, {
+                headers: { 'Accept': 'text/plain', 'X-Return-Format': 'text' }
+            }, 4500).then(async res => {
+                if (!res || !res.ok) return '';
+                const text = await res.text();
+                return (text && text.length > 20) ? `網頁擷取內容摘要:\n${text.substring(0, 3500)}` : '';
+            });
+
+            const results = await Promise.allSettled([oembedTask, readerTask]);
+            return results
+                .filter(r => r.status === 'fulfilled' && r.value)
+                .map(r => r.value)
+                .join('\n\n');
         }
 
         // 輔助函式：指數退避呼叫 Gemini API
@@ -1683,6 +1982,7 @@
             const apiKey = "";
             const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
             let delay = 1000;
+            let lastError = null;
             for (let attempt = 0; attempt < maxRetries; attempt++) {
                 try {
                     const response = await fetch(apiUrl, {
@@ -1693,16 +1993,24 @@
                     if (response.ok) {
                         return await response.json();
                     }
+                    const errBody = await response.json().catch(() => ({}));
+                    const errMsg = errBody?.error?.message || `HTTP ${response.status}`;
+                    const err = new Error(errMsg);
                     if (response.status >= 400 && response.status < 500 && response.status !== 429) {
-                        const errBody = await response.json().catch(() => ({}));
-                        throw new Error(errBody?.error?.message || `HTTP ${response.status}`);
+                        err.nonRetryable = true;
+                        throw err;
                     }
+                    lastError = err;
                 } catch (err) {
-                    if (attempt === maxRetries - 1) throw err;
+                    if (err && err.nonRetryable) throw err;
+                    lastError = err;
                 }
-                await new Promise(r => setTimeout(r, delay));
-                delay *= 2;
+                if (attempt < maxRetries - 1) {
+                    await new Promise(r => setTimeout(r, delay));
+                    delay *= 2;
+                }
             }
+            throw lastError || new Error('Gemini API 請求失敗');
         }
 
         window.analyzeRecipeWithAI = async function() {
@@ -1743,7 +2051,7 @@
   "name": "中文酒名 (例如：伯爵茶琴通寧)",
   "engName": "英文酒名 (例如：Earl Grey Gin & Tonic)",
   "base": "必須嚴格為以下其一：威士忌、萊姆酒、琴酒、伏特加、龍舌蘭、利口酒、其他",
-  "type": "必須嚴格為以下其一：Simple Mix、Build、Stir、Shake、Blend",
+  "type": "必須嚴格為以下其一：Simple Mix、Build、Stir、Shake、Blend、Infuse",
   "ingredients": ["材料1 份量 (例如：琴酒 45ml)", "材料2 份量"],
   "method": "詳細作法步驟 (多步驟請用換行符號 \\n 分隔)",
   "highlight": "口感描述、風味亮點或來源筆記",
@@ -1784,6 +2092,8 @@
                 try {
                     result = await callGeminiWithRetry(payload);
                 } catch (firstErr) {
+                    const shouldFallback = Boolean(payload.tools) && (!firstErr?.nonRetryable || /tool|search|grounding/i.test(firstErr?.message || ''));
+                    if (!shouldFallback) throw firstErr;
                     // 若 Search Grounding 在特定環境下失敗，退回純推論 JSON 模式重試
                     delete payload.tools;
                     payload.generationConfig = { responseMimeType: "application/json" };
@@ -1812,13 +2122,15 @@
                     document.getElementById('inp-base').value = recipe.base;
                 }
 
-                const validTypes = ["Simple Mix", "Build", "Stir", "Shake", "Blend"];
+                const validTypes = ["Simple Mix", "Build", "Stir", "Shake", "Blend", "Infuse"];
                 if (recipe.type && validTypes.includes(recipe.type)) {
                     document.getElementById('inp-type').value = recipe.type;
                 }
 
                 if (Array.isArray(recipe.ingredients)) {
                     document.getElementById('inp-ingredients').value = recipe.ingredients.join('\n');
+                } else if (typeof recipe.ingredients === 'string') {
+                    document.getElementById('inp-ingredients').value = recipe.ingredients;
                 }
                 if (recipe.method) {
                     document.getElementById('inp-method').value = recipe.method;
@@ -1828,6 +2140,8 @@
                 }
                 if (Array.isArray(recipe.tags)) {
                     document.getElementById('inp-tags').value = recipe.tags.join(', ');
+                } else if (typeof recipe.tags === 'string') {
+                    document.getElementById('inp-tags').value = recipe.tags;
                 }
 
                 if (recipe.icon && iconList.includes(recipe.icon)) {
@@ -1839,23 +2153,25 @@
 
                 // 擷取搜尋來源引用 (Grounding Metadata)
                 let sourcesHtml = '';
-                const attributions = candidate?.groundingMetadata?.groundingAttributions;
-                if (Array.isArray(attributions) && attributions.length > 0) {
-                    const validSources = attributions
-                        .map(a => ({ uri: a.web?.uri, title: a.web?.title }))
+                const rawChunks = candidate?.groundingMetadata?.groundingChunks || candidate?.groundingMetadata?.groundingAttributions;
+                if (Array.isArray(rawChunks) && rawChunks.length > 0) {
+                    const validSources = rawChunks
+                        .map(a => ({ uri: sanitizeUrl(a.web?.uri), title: a.web?.title }))
                         .filter(s => s.uri && s.title)
                         .slice(0, 2);
                     if (validSources.length > 0) {
-                        sourcesHtml = `<div class="mt-1.5 pt-1.5 border-t border-white/10 text-[11px] text-gray-400">參考來源：${validSources.map(s => `<a href="${s.uri}" target="_blank" class="text-accent-blue underline hover:text-blue-300 mr-2">${s.title}</a>`).join('')}</div>`;
+                        sourcesHtml = `<div class="mt-1.5 pt-1.5 border-t border-white/10 text-[11px] text-gray-400">參考來源：${validSources.map(s => `<a href="${escapeHtml(s.uri)}" target="_blank" rel="noopener noreferrer" class="text-accent-blue underline hover:text-blue-300 mr-2">${escapeHtml(s.title)}</a>`).join('')}</div>`;
                     }
                 }
 
+                const safeRecipeName = escapeHtml(recipe.name || '新調酒');
+                const safeSummary = recipe.sourceSummary ? `<p class="text-gray-300 mt-1">${escapeHtml(recipe.sourceSummary)}</p>` : '';
                 statusBox.innerHTML = `
                     <div class="text-green-400 font-bold flex items-center gap-1.5">
                         <i class="fas fa-check-circle"></i>
-                        <span>辨識完成！已自動填入「${recipe.name || '新調酒'}」酒譜資料</span>
+                        <span>辨識完成！已自動填入「${safeRecipeName}」酒譜資料</span>
                     </div>
-                    ${recipe.sourceSummary ? `<p class="text-gray-300 mt-1">${recipe.sourceSummary}</p>` : ''}
+                    ${safeSummary}
                     ${sourcesHtml}
                 `;
 
@@ -1869,7 +2185,8 @@
 
             } catch (err) {
                 console.error("AI Recipe Analysis Error:", err);
-                statusBox.innerHTML = `<span class="text-red-400"><i class="fas fa-exclamation-circle mr-1"></i>辨識失敗：${err.message || '無法讀取該連結，建議直接複製貼文文字或上傳截圖重試。'}</span>`;
+                const safeErrMsg = escapeHtml(err?.message || '無法讀取該連結，建議直接複製貼文文字或上傳截圖重試。');
+                statusBox.innerHTML = `<span class="text-red-400"><i class="fas fa-exclamation-circle mr-1"></i>辨識失敗：${safeErrMsg}</span>`;
             } finally {
                 btn.disabled = false;
                 btn.classList.remove('opacity-70', 'cursor-not-allowed');
@@ -1879,7 +2196,10 @@
         };
 
         window.openEditor = function(isEdit = false) { 
-            if(window.isFabOpen) window.toggleFab(); 
+            if (window.isFabOpen) window.toggleFab(); 
+            const scrollBody = document.getElementById('editor-scroll-body');
+            if (scrollBody) scrollBody.scrollTop = 0;
+
             const titleEl = document.getElementById('editor-title'); 
             const editIdInput = document.getElementById('edit-id'); 
             const imgPreview = document.getElementById('img-preview'); 
@@ -1912,22 +2232,21 @@
             window.renderCategoryEditorList(); 
             
             if (isEdit && window.currentViewingId) { 
-                const drink = window.drinks.find(d => d.id === window.currentViewingId); 
+                const drink = window.drinks.find(d => String(d.id) === String(window.currentViewingId)); 
+                if (!drink) return;
                 window.closeViewModal(); 
                 titleEl.textContent = '編輯調酒'; 
                 editIdInput.value = drink.id; 
-                document.getElementById('inp-name').value = drink.name; 
+                document.getElementById('inp-name').value = drink.name || ''; 
                 document.getElementById('inp-engname').value = drink.engName || ''; 
-                document.getElementById('inp-base').value = drink.base; 
-                document.getElementById('inp-type').value = drink.type; 
-                document.getElementById('inp-ingredients').value = (drink.ingredients || []).join('\n'); 
-                document.getElementById('inp-method').value = drink.method; 
-                document.getElementById('inp-highlight').value = drink.highlight; 
-                document.getElementById('inp-tags').value = (drink.tags || []).join(', '); 
-                setTimeout(() => { 
-                    const r = document.querySelector(`input[name="cat"][value="${drink.category}"]`); 
-                    if(r) r.checked = true; 
-                }, 100); 
+                document.getElementById('inp-base').value = drink.base || '其他'; 
+                document.getElementById('inp-type').value = drink.type || 'Simple Mix'; 
+                document.getElementById('inp-ingredients').value = Array.isArray(drink.ingredients) ? drink.ingredients.join('\n') : (drink.ingredients || ''); 
+                document.getElementById('inp-method').value = drink.method || ''; 
+                document.getElementById('inp-highlight').value = drink.highlight || ''; 
+                document.getElementById('inp-tags').value = Array.isArray(drink.tags) ? drink.tags.join(', ') : (drink.tags || ''); 
+                const matchedRadio = Array.from(document.querySelectorAll('input[name="cat"]')).find(r => r.value === String(drink.category));
+                if (matchedRadio) matchedRadio.checked = true;
                 window.selectedIcon = drink.icon || 'fa-cocktail'; 
                 window.selectedColor = drink.color || 'text-white'; 
                 if (drink.image) { 
@@ -1939,23 +2258,17 @@
             } else { 
                 titleEl.textContent = '新增調酒'; 
                 editIdInput.value = ''; 
-                setTimeout(() => { 
-                    const r = document.querySelector('input[name="cat"]'); 
-                    if(r) r.checked = true; 
-                }, 100); 
+                const firstRadio = document.querySelector('input[name="cat"]');
+                if (firstRadio) firstRadio.checked = true;
             } 
             window.renderIconSelector(); 
             window.renderColorSelector(); 
             window.updatePreviewIcon(); 
-            const m = document.getElementById('editor-modal'); 
-            m.classList.remove('hidden'); 
-            setTimeout(() => m.classList.remove('opacity-0'), 10); 
+            openModalAnimated('editor-modal');
         };
 
         window.closeEditor = function() { 
-            const m = document.getElementById('editor-modal'); 
-            m.classList.add('opacity-0'); 
-            setTimeout(() => m.classList.add('hidden'), 300); 
+            closeModalAnimated('editor-modal');
         };
 
         window.editCurrentDrink = function() { 
@@ -1964,42 +2277,49 @@
 
         window.saveDrink = async function() { 
             const name = document.getElementById('inp-name').value.trim(); 
-            if(!name) { window.customAlert('請輸入酒名'); return; }
+            if (!name) { window.customAlert('請輸入酒名'); return; }
             const catEl = document.querySelector('input[name="cat"]:checked'); 
-            if(!catEl) { window.customAlert('請選擇分類'); return; }
+            if (!catEl) { window.customAlert('請選擇分類'); return; }
             const category = catEl.value; 
             const editId = document.getElementById('edit-id').value; 
             
-            let finalImage = window.tempImageBase64;
+            const finalImage = window.tempImageBase64 || null;
             let finalAvailable = true;
+            let resolvedId = Date.now();
             if (editId) {
-                const existing = window.drinks.find(d => d.id == editId);
-                if(existing) {
-                    if (!finalImage) finalImage = existing.image;
+                const existing = window.drinks.find(d => String(d.id) === String(editId));
+                if (existing) {
+                    resolvedId = existing.id;
                     if (existing.available === false) finalAvailable = false;
+                } else {
+                    resolvedId = /^\d+$/.test(editId) ? Number(editId) : editId;
                 }
             }
 
             const newDrink = { 
-                id: editId ? parseInt(editId) : Date.now(), 
+                id: resolvedId, 
                 name, 
                 engName: document.getElementById('inp-engname').value.trim(), 
                 base: document.getElementById('inp-base').value, 
                 type: document.getElementById('inp-type').value, 
                 category, 
-                ingredients: document.getElementById('inp-ingredients').value.split('\n').filter(l=>l.trim()), 
+                ingredients: document.getElementById('inp-ingredients').value.split('\n').filter(l => l.trim()), 
                 method: document.getElementById('inp-method').value, 
                 highlight: document.getElementById('inp-highlight').value, 
-                tags: document.getElementById('inp-tags').value.split(',').map(t=>t.trim()).filter(t=>t), 
+                tags: document.getElementById('inp-tags').value.split(',').map(t => t.trim()).filter(t => t), 
                 icon: window.selectedIcon, 
                 color: window.selectedColor, 
                 image: finalImage,
                 available: finalAvailable 
             }; 
             
-            if(editId) { 
-                const idx = window.drinks.findIndex(d => d.id == editId); 
-                if(idx !== -1) window.drinks[idx] = newDrink; 
+            if (editId) { 
+                const idx = window.drinks.findIndex(d => String(d.id) === String(editId)); 
+                if (idx !== -1) {
+                    window.drinks[idx] = newDrink;
+                } else {
+                    window.drinks.push(newDrink);
+                }
             } else { 
                 window.drinks.push(newDrink); 
             } 
@@ -2014,11 +2334,12 @@
         window.confirmDelete = async function() { 
             const pwd = await window.customPrompt('警告：這將永久刪除此調酒！\n請輸入密碼以確認刪除：', '刪除確認', 'password');
             if (pwd === window.bartenderPassword) {
-                if(window.currentViewingId) { 
-                    window.drinks = window.drinks.filter(d => d.id !== window.currentViewingId); 
+                if (window.currentViewingId) { 
+                    const deleteId = window.currentViewingId;
+                    window.drinks = window.drinks.filter(d => String(d.id) !== String(deleteId)); 
                     window.saveData(); 
-                    if(window.isCloudConnected) {
-                        deleteDoc(doc(db, ...basePath, 'drinks', window.currentViewingId.toString())).catch(e => console.error(e));
+                    if (window.isCloudConnected) {
+                        deleteDoc(doc(db, ...basePath, 'drinks', deleteId.toString())).catch(e => console.error(e));
                     }
                     window.closeViewModal(); 
                     window.showToast('已成功刪除該調酒！');
@@ -2030,57 +2351,121 @@
 
         window.addNewCategory = function() { 
             const val = document.getElementById('new-cat-input').value.trim(); 
-            if(!val) return; 
+            if (!val) return; 
             const newCat = { id: 'cat_' + Date.now(), name: val, order: Date.now() }; 
             window.categories.push(newCat); 
             window.saveCategories(); 
-            if(window.isCloudConnected) { 
-                setDoc(doc(db, ...basePath, 'categories', newCat.id.toString()), newCat); 
+            if (window.isCloudConnected) { 
+                setDoc(doc(db, ...basePath, 'categories', newCat.id.toString()), newCat).catch(e => console.warn(e)); 
             } 
             document.getElementById('new-cat-input').value = ''; 
         };
 
         window.deleteCategory = async function(id) { 
-            if(window.categories.length <= 1) { 
+            if (window.categories.length <= 1) { 
                 window.customAlert("請至少保留一個分類"); 
                 return; 
             }
-            if(await window.customConfirm('確定刪除分類？')) { 
-                window.categories = window.categories.filter(c => c.id !== id); 
+            if (await window.customConfirm('確定刪除分類？')) { 
+                const filterReset = String(window.currentFilter) === String(id);
+                if (filterReset) window.currentFilter = 'all';
+                window.categories = window.categories.filter(c => String(c.id) !== String(id)); 
                 window.saveCategories(); 
-                if(window.isCloudConnected) { 
-                    deleteDoc(doc(db, ...basePath, 'categories', id.toString())); 
+                if (filterReset) window.renderDrinks();
+                if (window.isCloudConnected) { 
+                    deleteDoc(doc(db, ...basePath, 'categories', id.toString())).catch(e => console.warn(e)); 
                 } 
             } 
         };
 
         window.pickRandom = function() { 
-            const d = window.drinks[Math.floor(Math.random() * window.drinks.length)]; 
-            if(d) window.openMenuDetail(d.id); 
+            const pool = window.currentUser.role === 'bartender'
+                ? window.drinks
+                : window.drinks.filter(d => d.available !== false);
+            if (pool.length === 0) {
+                window.showToast('目前沒有可點的調酒！');
+                return;
+            }
+            const d = pool[Math.floor(Math.random() * pool.length)]; 
+            if (d) window.openMenuDetail(d.id); 
         };
 
         window.renderCategoryEditorList = function() { 
-            const listHtml = window.categories.map(cat => 
-                `<div class="flex items-center justify-between bg-white/5 p-2 rounded hover:bg-white/10 group">
-                    <label class="flex items-center gap-2 cursor-pointer text-sm text-gray-300 flex-1">
-                        <input type="radio" name="cat" value="${cat.id}" class="accent-bar-gold"> ${cat.name}
-                    </label>
-                    <button onclick="window.deleteCategory('${cat.id}')" class="text-gray-500 hover:text-red-400 opacity-30 group-hover:opacity-100 p-1"><i class="fas fa-times"></i></button>
-                </div>`
-            ).join('');
-            document.getElementById('category-editor-list').innerHTML = listHtml; 
+            const container = document.getElementById('category-editor-list');
+            if (!container) return;
+            const prevChecked = container.querySelector('input[name="cat"]:checked')?.value;
+            container.innerHTML = '';
+
+            const fragment = document.createDocumentFragment();
+            window.categories.forEach(cat => {
+                const row = document.createElement('div');
+                row.className = 'flex items-center justify-between bg-white/5 p-2 rounded hover:bg-white/10 group';
+
+                const label = document.createElement('label');
+                label.className = 'flex items-center gap-2 cursor-pointer text-sm text-gray-300 flex-1';
+
+                const radio = document.createElement('input');
+                radio.type = 'radio';
+                radio.name = 'cat';
+                radio.value = cat.id;
+                radio.className = 'accent-bar-gold';
+                if (prevChecked && String(prevChecked) === String(cat.id)) {
+                    radio.checked = true;
+                }
+
+                label.appendChild(radio);
+                label.appendChild(document.createTextNode(' ' + cat.name));
+
+                const delBtn = document.createElement('button');
+                delBtn.className = 'text-gray-500 hover:text-red-400 opacity-30 group-hover:opacity-100 p-1';
+                delBtn.innerHTML = '<i class="fas fa-times"></i>';
+                delBtn.addEventListener('click', () => window.deleteCategory(cat.id));
+
+                row.appendChild(label);
+                row.appendChild(delBtn);
+                fragment.appendChild(row);
+            });
+            container.appendChild(fragment);
         };
 
         window.renderIconSelector = function() { 
-            document.getElementById('icon-selector').innerHTML = iconList.map(i => 
-                `<div class="icon-option ${i === window.selectedIcon ? 'selected' : ''}" onclick="window.selectIcon('${i}')"><i class="fas ${i}"></i></div>`
-            ).join(''); 
+            const container = document.getElementById('icon-selector');
+            if (!container) return;
+            if (!iconSelectorInitialized) {
+                container.innerHTML = iconList.map(i => 
+                    `<div class="icon-option" data-icon="${i}"><i class="fas ${i}"></i></div>`
+                ).join('');
+                container.addEventListener('click', (e) => {
+                    const option = e.target.closest('.icon-option');
+                    if (option && option.dataset.icon) {
+                        window.selectIcon(option.dataset.icon);
+                    }
+                });
+                iconSelectorInitialized = true;
+            }
+            container.querySelectorAll('.icon-option').forEach(el => {
+                el.classList.toggle('selected', el.dataset.icon === window.selectedIcon);
+            });
         };
 
         window.renderColorSelector = function() { 
-            document.getElementById('color-selector').innerHTML = colorList.map(c => 
-                `<div class="color-option ${c.c === window.selectedColor ? 'selected' : ''}" style="background-color: ${c.b}" onclick="window.selectColor('${c.c}')"></div>`
-            ).join(''); 
+            const container = document.getElementById('color-selector');
+            if (!container) return;
+            if (!colorSelectorInitialized) {
+                container.innerHTML = colorList.map(c => 
+                    `<div class="color-option" data-color="${c.c}" style="background-color: ${c.b}"></div>`
+                ).join('');
+                container.addEventListener('click', (e) => {
+                    const option = e.target.closest('.color-option');
+                    if (option && option.dataset.color) {
+                        window.selectColor(option.dataset.color);
+                    }
+                });
+                colorSelectorInitialized = true;
+            }
+            container.querySelectorAll('.color-option').forEach(el => {
+                el.classList.toggle('selected', el.dataset.color === window.selectedColor);
+            });
         };
 
         window.selectIcon = function(i) { 
@@ -2099,29 +2484,54 @@
             document.getElementById('preview-icon-display').className = `fas ${window.selectedIcon} text-3xl transition-colors ${window.selectedColor}`; 
         };
         
-        window.handleImageUpload = function(input) { 
-            if(input.files[0]) { 
-                const file = input.files[0]; 
-                if(file.size > 500 * 1024) { 
-                    window.customAlert("圖片太大囉！請使用小於 500KB 的圖片以免雲端同步失敗。"); 
-                    input.value = ''; 
-                    return; 
-                } 
-                const reader = new FileReader(); 
-                reader.onload = e => { 
-                    window.tempImageBase64 = e.target.result; 
-                    document.getElementById('img-preview').src = window.tempImageBase64; 
-                    document.getElementById('img-preview').classList.remove('hidden'); 
-                    document.getElementById('clear-img-btn').classList.remove('hidden'); 
-                }; 
-                reader.readAsDataURL(file); 
-            } 
+        window.handleImageUpload = async function(input) { 
+            if (!input.files || !input.files[0]) return;
+            const file = input.files[0];
+            try {
+                let finalDataUrl;
+                let wasCompressed = false;
+                if (file.size > 500 * 1024) {
+                    const result = await compressImageToDataUrl(file, 800, 0.8);
+                    finalDataUrl = result.dataUrl;
+                    wasCompressed = result.compressed;
+                } else {
+                    finalDataUrl = await new Promise((resolve, reject) => {
+                        const reader = new FileReader();
+                        reader.onerror = () => reject(new Error('讀取圖片失敗'));
+                        reader.onload = e => resolve(e.target.result);
+                        reader.readAsDataURL(file);
+                    });
+                }
+
+                const base64Part = finalDataUrl.split(',')[1] || '';
+                const approxBytes = Math.ceil(base64Part.length * 0.75);
+                if (approxBytes > 500 * 1024) {
+                    window.customAlert("圖片壓縮後仍超過 500KB！請換一張較小的圖片以免雲端同步失敗。");
+                    input.value = '';
+                    return;
+                }
+
+                window.tempImageBase64 = finalDataUrl;
+                const imgPreview = document.getElementById('img-preview');
+                imgPreview.src = finalDataUrl;
+                imgPreview.classList.remove('hidden');
+                document.getElementById('clear-img-btn').classList.remove('hidden');
+                if (wasCompressed) {
+                    window.showToast('✨ 圖片已自動最佳化壓縮');
+                }
+            } catch (err) {
+                console.error(err);
+                window.customAlert("圖片處理失敗，請確認檔案格式。");
+                input.value = '';
+            }
         };
 
         window.clearImage = function() { 
             window.tempImageBase64 = null; 
-            document.getElementById('img-upload').value=''; 
-            document.getElementById('img-preview').classList.add('hidden'); 
+            document.getElementById('img-upload').value = ''; 
+            const imgPreview = document.getElementById('img-preview');
+            imgPreview.src = '';
+            imgPreview.classList.add('hidden'); 
             document.getElementById('clear-img-btn').classList.add('hidden'); 
         };
 
@@ -2129,70 +2539,75 @@
         // 10. 啟動應用程式
         // ==========================================
         window.initApp = function() {
-            let storedDrinks = localStorage.getItem('binbar_data_v1');
-            if (!storedDrinks) {
-                const oldKeyData = localStorage.getItem('zongbin_drinks_local');
-                if (oldKeyData) { storedDrinks = oldKeyData; }
+            let drinksNeedSave = false;
+            let catsNeedSave = false;
+
+            let storedDrinks = safeGetStorageJson('binbar_data_v1', null);
+            if (!Array.isArray(storedDrinks)) {
+                storedDrinks = safeGetStorageJson('zongbin_drinks_local', null);
             }
-            if (storedDrinks) {
-                try {
-                    window.drinks = JSON.parse(storedDrinks);
-                    if (!Array.isArray(window.drinks)) throw new Error("Format error");
-                } catch(e) { window.drinks = []; }
-            }
-            if (!window.drinks || window.drinks.length === 0) { 
-                window.drinks = JSON.parse(JSON.stringify(fullDefaultDrinks)); 
-                window.saveData(); 
+            if (Array.isArray(storedDrinks) && storedDrinks.length > 0) {
+                window.drinks = storedDrinks;
+            } else {
+                window.drinks = JSON.parse(JSON.stringify(fullDefaultDrinks));
+                drinksNeedSave = true;
             }
 
-            const storedCats = localStorage.getItem('binbar_categories_v1');
-            if (storedCats) { 
-                window.categories = JSON.parse(storedCats); 
-            } else { 
-                window.categories = JSON.parse(JSON.stringify(defaultCategories)); 
-                window.saveCategories(); 
+            const storedCats = safeGetStorageJson('binbar_categories_v1', null);
+            if (Array.isArray(storedCats) && storedCats.length > 0) {
+                window.categories = storedCats;
+            } else {
+                window.categories = JSON.parse(JSON.stringify(defaultCategories));
+                catsNeedSave = true;
             }
 
-            if (!window.drinks.some(d => d.name === "螺絲起子")) {
-                window.drinks = window.drinks.filter(d => d.category !== 'classic');
-                const newClassics = fullDefaultDrinks.filter(d => d.category === 'classic');
-                window.drinks = [...window.drinks, ...newClassics];
-                window.saveData();
-            }
-            
-            if (!window.categories.some(c => c.id === 'classic')) {
-                window.categories.splice(1, 0, { id: 'classic', name: '經典調酒' });
-                window.saveCategories();
-            }
+            const legacyMigrated = safeGetStorage('binbar_legacy_migrated_v1');
+            if (!legacyMigrated) {
+                if (!window.drinks.some(d => d.name === "螺絲起子")) {
+                    window.drinks = window.drinks.filter(d => d.category !== 'classic');
+                    const newClassics = fullDefaultDrinks.filter(d => d.category === 'classic');
+                    window.drinks = [...window.drinks, ...newClassics];
+                    drinksNeedSave = true;
+                }
+                
+                if (!window.categories.some(c => c.id === 'classic')) {
+                    window.categories.splice(1, 0, { id: 'classic', name: '經典調酒' });
+                    catsNeedSave = true;
+                }
 
-            if (!window.categories.some(c => c.id === 'idiot')) {
-                window.categories.push({ id: 'idiot', name: '喝酒吧!笨蛋' });
-                window.saveCategories();
-                const newIdiotDrinks = fullDefaultDrinks.filter(d => d.category === 'idiot');
-                window.drinks = [...window.drinks, ...newIdiotDrinks];
-                window.saveData();
-            }
-
-            const storedOrders = localStorage.getItem('binbar_orders_v1');
-            if(storedOrders) { window.orders = JSON.parse(storedOrders); }
-
-            const storedMade = localStorage.getItem('binbar_made_v1');
-            if (storedMade) {
-                try { window.madeDrinks = JSON.parse(storedMade); } catch(e) { window.madeDrinks = []; }
+                if (!window.categories.some(c => c.id === 'idiot')) {
+                    window.categories.push({ id: 'idiot', name: '喝酒吧!笨蛋' });
+                    catsNeedSave = true;
+                    const newIdiotDrinks = fullDefaultDrinks.filter(d => d.category === 'idiot');
+                    window.drinks = [...window.drinks, ...newIdiotDrinks];
+                    drinksNeedSave = true;
+                }
+                safeSetStorage('binbar_legacy_migrated_v1', '1');
             }
 
-            let dataUpdated = false;
+            const storedOrders = safeGetStorageJson('binbar_orders_v1', []);
+            window.orders = Array.isArray(storedOrders) ? storedOrders : [];
+
+            const storedMade = safeGetStorageJson('binbar_made_v1', []);
+            window.madeDrinks = Array.isArray(storedMade) ? storedMade : [];
+
             window.drinks.forEach(d => {
                 if (d.name && d.name.includes(' (未解鎖)')) {
                     d.name = d.name.replace(' (未解鎖)', '');
-                    dataUpdated = true;
+                    drinksNeedSave = true;
                 }
-                if (d.tags && d.tags.includes('未解鎖')) {
+                if (Array.isArray(d.tags) && d.tags.includes('未解鎖')) {
                     d.tags = d.tags.filter(t => t !== '未解鎖');
-                    dataUpdated = true;
+                    drinksNeedSave = true;
                 }
             });
-            if (dataUpdated) window.saveData();
+
+            if (drinksNeedSave) {
+                safeSetStorage('binbar_data_v1', JSON.stringify(window.drinks));
+            }
+            if (catsNeedSave) {
+                safeSetStorage('binbar_categories_v1', JSON.stringify(window.categories));
+            }
 
             window.renderFilters();
             window.renderDrinks();
